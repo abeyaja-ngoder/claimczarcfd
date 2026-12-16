@@ -1,12 +1,7 @@
-// Site settings for InsuranceCase.
+// Site settings for ClaimCzar.
 export default {
-  // Contact address used by the contact form and the contact page.
-  contactEmail: 'insurancecase@gmail.com',
-
-  // AdSense publisher ID. Replace ad unit IDs below after creating them in AdSense.
-  adsenseClient: 'ca-pub-1570621704853929',
-
-  // Ad unit IDs from AdSense. Leave a slot empty to skip it.
+  contactEmail: 'claimczar@gmail.com',
+  adsenseClient: 'ca-pub-8390926415722428',
   adSlots: {
     'home-top': '',
     'home-middle': '',
