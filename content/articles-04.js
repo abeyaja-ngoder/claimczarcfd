@@ -1,182 +1,464 @@
 export default [
   {
-    slug: 'zero-based-budget-vs-pay-yourself-first',
-    title: 'Zero-Based Budget or Pay Yourself First? Choose the System You Can Keep',
+    slug: 'liquidity-ladder-duration-matching',
+    title: 'Liquidity Ladders and Duration Matching: Put Future Cash Needs First',
     category: 'finance',
-    summary: 'A practical comparison of two budgeting systems, including when each works, where each fails, and how to combine them.',
-    minutes: 8,
+    summary: 'A framework for matching bills, reserves, and long-term investments to the time and certainty of the cash each one must provide.',
+    minutes: 11,
     featured: true,
     updated: '2026-12-15',
-    body: `A zero-based budget gives every unit of expected income a job before the period begins. Pay-yourself-first budgeting automatically moves money to savings and goals, then lets the remaining amount fund regular spending. Neither method is universally better. The useful choice depends on how predictable your income and expenses are and how much detail you can maintain.
+    body: `A portfolio can be profitable in the long run and still fail if it must fund a near-term liability after an unfavourable price move. Liquidity-ladder planning starts with the date and reliability of future cash needs, then chooses assets whose access, volatility, credit exposure, and duration fit those needs.
 
-A system that is theoretically precise but abandoned after two weeks is less useful than a simple system reviewed every payday.
+The goal is not to eliminate uncertainty. It is to prevent a forced sale from turning temporary market volatility into a permanent funding loss.
 
-## When zero-based budgeting helps
+## List liabilities by certainty
 
-A zero-based plan is useful when income is limited, expenses are changing, debt repayment is urgent, or several irregular costs need attention. You can assign money to rent, food, insurance, repairs, taxes, and goals before deciding what is discretionary.
+Separate fixed obligations, likely spending, optional goals, and uncertain tail costs. Record amount, currency, date, inflation sensitivity, and whether the date can move. A tax payment due in six months is different from a retirement withdrawal beginning in fifteen years, even if both are “future spending.”
 
-Its weakness is false precision. If income is uncertain or the plan ignores annual costs, the balance may look complete while the cash account is not ready for a quarterly bill. Use cleared income and realistic ranges.
+Create a near-term cash layer, an intermediate layer, and a long-term growth layer. The first layer should tolerate little price risk. The intermediate layer can take measured risk if the cash date is flexible. The long-term layer can absorb volatility only when the owner can avoid selling during a drawdown.
 
-## When pay-yourself-first helps
+## Match duration, not yield headlines
 
-Automatic transfers work well for stable pay and clear priorities. On payday, money can move to an emergency reserve, retirement or investment account, tax reserve, and sinking funds. Spending then occurs from what remains, reducing the need for daily decisions.
+Duration describes sensitivity to interest rates and the timing of cash flows. A longer-duration bond can be useful for a distant liability but uncomfortable for money needed soon. A high distribution rate is not a substitute for capital stability, and a deposit, bond fund, and individual bond do not have identical protections or liquidity.
 
-Its weakness is that fixed transfers can create an overdraft when income falls or a large bill arrives. Automation should have a review rule, not run blindly.
+Record maturity, duration, credit quality, currency, fees, withdrawal terms, and the likely sale route. Include the possibility that liquidity disappears or a spread widens during stress.
 
-## Combine the strongest parts
+## Work a funding example
 
-Set a conservative automatic transfer, then use a short zero-based review for the remaining cash. Keep annual expenses in sinking funds and pause or reduce transfers when the income floor is breached. Give every account a named purpose so “saved” money is not accidentally spent.
+Assume a household needs 18,000 for a tax and tuition obligation over the next nine months, 40,000 for a flexible home project in three years, and retirement income in fifteen years. The first need should not depend on a volatile long-duration asset. The second can be staged if the date is flexible. The third can use a diversified growth allocation if the withdrawal plan is resilient. These are planning illustrations, not asset recommendations.
 
-Test the system against a late paycheck, a car repair, and a month with higher utilities. Track the lowest balance, not just the amount moved to savings. The best budget is a repeatable decision system that protects essentials, makes goals visible, and adapts before cash becomes tight.
+Run a shock in which rates rise, equities fall, and income is delayed. Ask which layer pays, how much remains, and whether rebalancing would require selling a depressed asset. If one account is expected to fund every layer, the plan is probably hiding a liquidity mismatch.
 
-## Work a one-month example
+## Refill and rebalance
 
-Suppose take-home income is 4,000, essential bills are 2,350, annual expenses require a 300 monthly sinking-fund transfer, and the desired savings transfer is 400. A zero-based plan assigns the remaining 950 before discretionary spending. A pay-yourself-first version could automate the 400 and 300, then use a weekly spending limit for the remaining cash. Both can work if the plan also holds back for irregular bills and leaves a clear rule for a late-pay month.
+Set a minimum cash floor, a review date, and a rule for replenishing a spent layer. Rebalancing should consider upcoming liabilities rather than only target percentages. A portfolio is not properly diversified if all assets must be sold at the same bad time to meet a fixed obligation.
 
-Write a minimum-income version before automating. If income falls to 3,400, decide which transfer pauses, which bills remain protected, and what spending is reduced. Review the lowest projected balance after pending payments, not only the amount saved at the end of the month. This turns a budgeting preference into a tested operating rule.
+## Why a profitable portfolio can still fail
 
-## Add a weekly control point
+A portfolio can be profitable over the long term and still fail to meet a specific obligation. The reason is timing. If money is needed in six months and the portfolio has fallen in value, the investor must sell at a loss. The long-term return is irrelevant if the money is not available when it is needed.
 
-Choose one day to compare the plan with cleared cash, pending payments, and the next fourteen days of bills. If the projected balance falls below the household floor, pause optional transfers before an overdraft occurs. If the balance stays above the floor for three cycles, increase a goal only after confirming annual expenses are funded.
+Liquidity-ladder planning addresses this by starting with the liabilities rather than the assets. Each future cash need is listed with its amount, date, currency, and certainty. Assets are then chosen to match those needs. The question is not what will earn the most. It is what will be available, in the right amount, at the right time, with an acceptable degree of certainty.
 
-The control point makes the system responsive without requiring every purchase to be logged. It also creates a record of why an automatic transfer was changed, which is useful when income varies or a large bill arrives.`,
+## The three layers
+
+A practical structure has three layers. The near-term cash layer funds obligations due within a year. It should tolerate little price risk, because there is no time to recover from a fall. The intermediate layer funds obligations due in one to five years. It can take measured risk if the date is flexible. The long-term growth layer funds distant goals. It can absorb volatility only if the owner can avoid selling during a drawdown.
+
+The layers should be funded in order. The near-term layer is filled first, because it has the least tolerance for error. The long-term layer is filled only when the nearer obligations are secure.
+
+## Duration: the sensitivity of value to interest rates
+
+Duration describes how much the value of a bond or bond fund changes when interest rates change. A longer-duration asset is more sensitive. If rates rise, its value falls more. If rates fall, its value rises more.
+
+For money needed soon, a long-duration asset is uncomfortable because a rate rise can reduce its value at exactly the wrong time. For a distant liability, a long-duration asset may be appropriate because there is time for the value to recover, and because it may match the sensitivity of the liability itself.
+
+Duration should be matched to the liability, not chosen for its yield. A high yield that comes with high duration is not a free return; it is compensation for interest-rate risk.
+
+## Yield is not stability
+
+A high distribution rate is not a substitute for capital stability. A fund that distributes a high income may be returning capital, taking more credit risk, or using leverage. The distribution rate tells the investor how much cash is paid out, not how much the capital is worth.
+
+The relevant questions are the credit quality, the duration, the currency, the fees, the withdrawal terms, and the likely sale route. A deposit, a bond fund, and an individual bond do not have identical protections or liquidity, even if their yields look similar.
+
+## Worked scenario: the nine-month obligation
+
+A household needs 18,000 for a tax and tuition obligation over the next nine months. The money is held in a long-duration bond fund. Rates rise and the fund falls by eight percent. The household must sell to meet the obligation and realises a loss of about 1,440.
+
+The loss is not large, but it was avoidable. The obligation was fixed and near-term, and the asset was volatile. A near-term cash layer would have avoided the forced sale.
+
+## Worked scenario: the three-year project
+
+A household plans 40,000 for a home project in three years. The date is somewhat flexible: the project can be delayed by a year if markets are unfavourable. An intermediate layer with measured risk is appropriate, because the flexibility allows the household to wait for recovery.
+
+If the date were fixed, the intermediate layer would need to be more conservative. Flexibility is what permits risk. Without flexibility, the asset must be chosen for certainty.
+
+## Worked scenario: the fifteen-year goal
+
+Retirement income in fifteen years can be funded from a diversified growth allocation, provided the withdrawal plan is resilient. The resilience comes from the cash layer: if the near-term layer is funded, the household does not need to sell growth assets during a drawdown to meet immediate obligations.
+
+The withdrawal plan should specify which layer pays in a bad year. If the answer is "the growth assets, because that is where the money is", the plan is fragile.
+
+## The shock test
+
+Run a combined shock: rates rise, equities fall, and income is delayed. Ask which layer pays, how much remains, and whether rebalancing would require selling a depressed asset. If one account is expected to fund every layer, the plan is probably hiding a liquidity mismatch.
+
+The shock test should also include a second shock in the following year, because the first shock may deplete the cash layer. A plan that survives one bad year but not two is not resilient.
+
+## Refill and rebalancing rules
+
+Set a minimum cash floor, a review date, and a rule for replenishing a spent layer. Rebalancing should consider upcoming liabilities rather than only target percentages. If a large obligation is due next year, the near-term layer should be increased even if that means deviating from the target allocation.
+
+The refill rule should specify the source of replenishment: new savings, income, or a transfer from a longer layer. It should also specify what happens if the source is unavailable.
+
+## Currency and inflation
+
+Liabilities have a currency and an inflation sensitivity. An asset that matches the amount but not the currency, or that matches the nominal amount but not the purchasing power, is an imperfect match. The currency and inflation exposure of each layer should be recorded.
+
+## Common mistakes
+
+The most common mistakes are choosing assets by yield rather than by liability, holding near-term money in volatile assets, assuming that a long-term return will be available on a short-term date, failing to fund the cash layer first, and rebalancing without considering upcoming obligations. Each is avoidable by starting with the liabilities.
+
+## The decision rule
+
+Put future cash needs first. List them, date them, and fund the near-term layer before the long-term one. Match duration to the liability, not to the yield. And test the plan against a combined shock. A portfolio is not properly diversified if all of its assets must be sold at the same bad time to meet a fixed obligation.`,
   },
   {
-    slug: 'emergency-fund-size-by-risk',
-    title: 'How Big Should an Emergency Fund Be? Measure Risk Before Picking a Number',
+    slug: 'inflation-linked-vs-nominal-bonds',
+    title: 'Inflation-Linked vs Nominal Bonds: Matching Money to Real Spending',
     category: 'finance',
-    summary: 'A framework for sizing cash reserves around income stability, dependants, insurance gaps, debt, and the speed at which you can recover.',
+    summary: 'How nominal yield, real yield, indexation, inflation expectations, duration, tax, and deflation risk change a bond comparison.',
+    minutes: 10,
+    updated: '2026-12-15',
+    body: `A nominal bond promises cash amounts stated in currency terms. An inflation-linked bond adjusts some part of its principal or interest according to a reference inflation index. The distinction is not simply “which pays more.” It is about whether the asset’s cash flows match the purchasing-power risk of the liability.
+
+Inflation-linked securities can still fall in market value, carry duration risk, use a lagged index, and produce tax consequences that differ by jurisdiction. They are not a perfect hedge against every household expense.
+
+## Define the inflation exposure
+
+A general consumer index may not match a household whose main costs are rent, healthcare, education, energy, or imported goods. A business’s cost base may move with wages or commodities rather than the headline index. Identify the real spending basket before choosing the instrument.
+
+Record the reference index, publication lag, floor or deflation treatment, maturity, currency, liquidity, and tax treatment. A bond linked to one country’s inflation index may be a poor match for a liability in another currency.
+
+## Interpret the break-even idea
+
+The difference between nominal and real yields can provide an implied inflation expectation for comparable maturity and credit quality. It is not a forecast and may include liquidity, tax, and risk premia. Comparing securities with different duration or credit quality makes the inference weaker.
+
+Use a scenario table: inflation lower than expected, close to expected, and materially higher. Show nominal cash flow, real purchasing power, market price sensitivity, and the date money is needed.
+
+## Work a liability example
+
+A retiree with expenses that rise broadly with a local price index may value indexed cash flows, while a saver funding a fixed tuition bill may prefer certainty about the nominal amount. A company paying imported inputs may face currency risk that inflation linkage alone does not solve. The right comparison starts with the liability, not the product label.
+
+Also check whether indexation is paid at maturity or through coupons and whether taxation is triggered before cash is received. A technically inflation-linked asset can create a liquidity problem if tax or withdrawals arrive at a different time.
+
+## Decision test
+
+Use inflation-linked exposure when it materially aligns with the spending risk, the currency, the horizon, and the investor’s liquidity needs. Use nominal assets when the obligation is fixed and the price-risk trade-off is clearer. Diversification may be more robust than treating either instrument as a universal hedge.
+
+## The core distinction
+
+A nominal bond promises fixed cash amounts in currency terms. If inflation rises, the purchasing power of those amounts falls. The investor bears the inflation risk.
+
+An inflation-linked bond adjusts some part of its principal or interest according to a reference inflation index. If inflation rises, the cash flows rise. The investor is protected against the measured inflation, but not against inflation that the index does not capture.
+
+The choice is therefore about the liability. If the spending that the bond must fund rises with inflation, an inflation-linked bond matches it. If the spending is fixed in nominal terms, a nominal bond matches it.
+
+## The reference index and its limitations
+
+An inflation-linked bond is linked to a specific index, usually a consumer price index. That index measures a basket of goods and services. A household's actual spending may differ substantially: rent, healthcare, education, and energy may rise faster or slower than the index.
+
+The index is also published with a lag, so the adjustment reflects inflation from an earlier period. In a period of rapidly changing inflation, the lag matters.
+
+The currency matters too. A bond linked to one country's inflation index is a poor match for a liability in another currency, because it introduces currency risk on top of inflation risk.
+
+## Real yield and nominal yield
+
+A nominal bond has a nominal yield. An inflation-linked bond has a real yield, which is the yield after inflation. The difference between the two, for comparable maturity and credit quality, gives an implied inflation expectation.
+
+That implied expectation is not a forecast. It includes liquidity premia, tax effects, and risk premia. Comparing securities with different duration or credit quality makes the inference weaker. The break-even inflation rate is a useful concept, but it should not be treated as a prediction.
+
+## Duration risk remains
+
+Inflation-linked bonds still have duration risk. Their market value falls when real interest rates rise. An investor who must sell before maturity can realise a loss, even though the bond is inflation-linked.
+
+This is a common misunderstanding. Inflation linkage protects the purchasing power of the cash flows if the bond is held to maturity. It does not protect the market value if the bond is sold early. The duration should be matched to the date the money is needed.
+
+## Deflation risk
+
+Some inflation-linked bonds have a floor that protects the principal against deflation. Others do not. In a deflationary period, the principal may be reduced. The floor, if any, and the conditions under which it applies should be checked.
+
+## Tax and the timing of cash
+
+Indexation may be taxed before the cash is received, depending on the jurisdiction. If the principal is adjusted upward and the adjustment is taxed annually, the investor may owe tax on income that has not yet been paid. This is sometimes called phantom income.
+
+The timing of indexation also matters. If indexation is paid through coupons, the cash arrives regularly. If it is paid at maturity, the cash arrives at the end. A liability that requires regular cash may not be well matched by a bond that pays at maturity.
+
+## Worked scenario: the retiree and the fixed bill
+
+A retiree has expenses that rise broadly with a local price index. An inflation-linked bond matches those expenses, because its cash flows rise with the index. A nominal bond does not, because its cash flows are fixed and their purchasing power falls.
+
+A saver is funding a fixed tuition bill of a stated nominal amount. A nominal bond matches that bill, because the amount is known. An inflation-linked bond may pay more or less than the bill, depending on inflation.
+
+The right comparison starts with the liability, not the product label.
+
+## Worked scenario: the business and the imported input
+
+A company pays for imported inputs whose cost depends on the exchange rate and on foreign inflation. An inflation-linked bond linked to a domestic index does not match that exposure. It protects against domestic inflation, not against the cost of imported inputs.
+
+The company needs a different hedge, or a combination of hedges. Inflation linkage alone does not solve currency risk.
+
+## Scenario analysis
+
+Build a scenario table with inflation lower than expected, close to expected, and materially higher. For each scenario, show the nominal cash flow, the real purchasing power, the market price sensitivity, and the date the money is needed. The table makes the trade-off visible.
+
+## Common mistakes
+
+The most common mistakes are assuming that inflation-linked bonds cannot fall in value, assuming that the index matches the household's spending, ignoring the lag, ignoring the tax timing, and choosing the product before identifying the liability. Each is avoidable by starting with the spending risk.
+
+## The decision rule
+
+Use inflation-linked exposure when it materially aligns with the spending risk, the currency, the horizon, and the liquidity needs. Use nominal assets when the obligation is fixed and the trade-off is clearer. Diversification may be more robust than treating either instrument as a universal hedge.`,
+  },
+  {
+    slug: 'portfolio-concentration-position-sizing',
+    title: 'Portfolio Concentration and Position Sizing: Risk Is More Than the Number of Holdings',
+    category: 'finance',
+    summary: 'How look-through exposure, correlation, liquidity, downside tolerance, and rebalancing rules shape the size of a single investment.',
+    minutes: 10,
+    updated: '2026-12-15',
+    body: `Owning many funds does not guarantee diversification. Several funds may hold the same company, sector, country, factor, currency, or economic driver. Concentration is an exposure problem, not a simple count of line items.
+
+Position sizing is the discipline of deciding how much loss, volatility, illiquidity, or recovery time a portfolio can tolerate before the position damages its purpose.
+
+## Look through the labels
+
+List direct holdings, fund top holdings, sector weights, geographic exposure, currency, employer stock, property, business equity, and human capital. A person may appear diversified in an investment account while being concentrated in the same industry through employment and pension benefits.
+
+Separate price correlation from economic correlation. Two assets can have different tickers but fall together during a liquidity shock. Record how quickly each position can be sold and whether selling creates tax, contractual, or reputational consequences.
+
+## Size from loss tolerance
+
+Choose a maximum tolerable loss in currency and time, then test the position against a severe but plausible decline. A 15 percent position that falls 60 percent can remove 9 percent of the portfolio before tax and fees, and recovery may take years. The arithmetic is simple; the behavioural and income consequences are not.
+
+Set a rule for adding, trimming, or doing nothing. A concentration may be intentional, but “I will sell if it feels dangerous” is not an operating rule. Include a no-trade condition when taxes or liquidity make immediate action harmful.
+
+## Work a look-through example
+
+Suppose three broad funds each hold 4 percent in the same technology company, and an employee also holds company shares. The visible account may show modest exposure, but the household’s economic exposure is larger. Add options, bonuses, and job dependence if they move with the same company.
+
+Run a decline scenario, an industry shock, and a forced-sale scenario. Record the portfolio loss, income effect, tax cost, and time required to rebalance. If the result threatens essential goals, reduce concentration gradually or seek regulated advice.
+
+## Review the reason for holding
+
+Every concentrated position should have a documented role: growth, control, liability hedge, income, or legacy. If the reason disappears, the position should not continue by inertia. Reassess after a job change, inheritance, merger, fund reclassification, or major price increase.
+
+## Why the number of holdings is misleading
+
+A portfolio with twenty holdings can be less diversified than a portfolio with five. The number of holdings says nothing about what those holdings own. Several funds may hold the same company, the same sector, the same country, or the same economic driver. The labels are different; the exposure is the same.
+
+Concentration is an exposure problem, not a counting problem. The correct question is what the portfolio owns when the labels are removed. That requires looking through the funds to their underlying holdings.
+
+## Look-through exposure
+
+The look-through process lists direct holdings, fund top holdings, sector weights, geographic exposure, currency, employer stock, property, business equity, and human capital. Each of these is an exposure.
+
+Human capital is the most overlooked. A person who works in an industry is exposed to that industry through their income, their pension, and their investments. If the industry declines, the income, the pension, and the investments may all be affected at once. The portfolio appears diversified, but the household is concentrated.
+
+## Correlation: price and economic
+
+Two assets can have different tickers and still fall together during a liquidity shock. Price correlation measures how they move together in the market. Economic correlation measures whether they depend on the same underlying driver.
+
+A portfolio may have low price correlation in normal markets and high correlation in a crisis. The correlation that matters is the one that appears when the portfolio needs to be sold. Diversification that disappears in a crisis is not diversification.
+
+## Position sizing from loss tolerance
+
+Position sizing starts with a maximum tolerable loss, expressed in currency and time. The position is then tested against a severe but plausible decline. A fifteen percent position that falls sixty percent removes nine percent of the portfolio before tax and fees, and recovery may take years.
+
+The arithmetic is simple. The behavioural and income consequences are not. A loss that forces a change in spending, a delay in retirement, or a sale at the wrong time is more damaging than the percentage suggests.
+
+## The operating rule
+
+A concentration may be intentional. But "I will sell if it feels dangerous" is not an operating rule. The rule should specify the conditions for adding, trimming, or doing nothing, and the conditions under which no trade should be made because taxes or liquidity make action harmful.
+
+The rule should be written down and reviewed. A position that is held by inertia, without a documented reason, is a concentration that has not been decided.
+
+## Worked scenario: the hidden technology exposure
+
+Three broad funds each hold four percent in the same technology company. An employee also holds company shares, receives bonuses linked to the company, and has a pension invested in the same sector. The visible account shows modest exposure. The household's economic exposure is much larger.
+
+A decline in that company affects the shares, the bonus, the pension, and the funds simultaneously. The concentration is not in the account; it is in the household.
+
+## Worked scenario: the forced sale
+
+A concentrated position must be sold to meet an obligation during a decline. The sale realises a loss, triggers tax, and removes the possibility of recovery. The position size was chosen without considering the liquidity need.
+
+Position sizing should consider not only the potential loss but also the possibility of a forced sale. A position that cannot be held through a decline is larger than it appears.
+
+## The reason for holding
+
+Every concentrated position should have a documented role: growth, control, liability hedge, income, or legacy. If the reason disappears, the position should not continue by inertia. Reassess after a job change, an inheritance, a merger, a fund reclassification, or a major price increase.
+
+## Common mistakes
+
+The most common mistakes are counting holdings instead of exposures, ignoring human capital, assuming that correlation in normal markets will hold in a crisis, sizing positions without a loss tolerance, and holding concentrated positions by inertia. Each is avoidable with a look-through analysis and a written rule.
+
+## The decision rule
+
+Diversification is about exposure, not about labels. Look through the funds, include human capital, test the correlation in a crisis, size the position from the loss tolerance, and write down the rule. Risk is more than the number of holdings.`,
+  },
+  {
+    slug: 'tax-lot-capital-gains-ledger',
+    title: 'Tax Lots and Capital Gains: Build the Ledger Before You Sell',
+    category: 'finance',
+    summary: 'Why acquisition dates, cost basis, currency, fees, corporate actions, and local matching rules can change the result of an investment sale.',
+    minutes: 10,
+    updated: '2026-12-15',
+    body: `A sale decision can look simple on a portfolio screen while the tax result depends on which units were sold. Tax lots may have different acquisition dates, prices, currencies, fees, reinvested distributions, corporate actions, and inherited or transferred basis. The applicable matching and holding-period rules vary sharply by jurisdiction.
+
+A clean ledger is not administrative trivia. It is evidence for a tax calculation and a way to avoid selling the wrong economic exposure.
+
+## Record the lot facts
+
+For each purchase, record date, quantity, price, commission, currency, exchange rate, account, reinvestment, split, merger, transfer, and adjusted cost basis. Keep broker statements but do not assume the broker’s basis is complete after a transfer, cross-border move, or corporate action.
+
+Identify which disposal method the local rules use or permit. Some systems match specific lots; others use pooled or chronological rules. “I sold the shares bought last year” may not be legally meaningful in your jurisdiction.
+
+## Add the non-market items
+
+Capital gains may interact with losses, income thresholds, holding periods, residence, trusts, retirement accounts, and tax-advantaged wrappers. Transaction fees, withholding, currency conversion, and dividend reinvestment can change basis. Do not apply a rule from an online forum without matching the account type and tax residence.
+
+Before selling, estimate proceeds, basis, gain or loss, tax reserve, and the portfolio effect. If the sale is for rebalancing, compare the tax cost with the concentration risk being reduced.
+
+## Work a ledger example
+
+Imagine three purchases of the same fund at different prices and a partial sale during a currency move. The screen may show one average cost, while a specific-lot or pooled-basis rule produces a different gain. The right answer requires the local tax method and complete records. Use the example to identify missing documents, not to calculate a personal liability.
+
+Save trade confirmations, statements, transfer records, and corporate-action notices. If a record is missing, request it before an irreversible sale where possible.
+
+## Set a review threshold
+
+Use a tax professional for cross-border holdings, inherited assets, employee equity, business sales, trusts, large losses, or a transaction that could change a tax bracket. The practical sequence is: reconcile the ledger, identify the rule, model the cash tax, then decide whether the investment trade still serves its purpose.
+
+## Why the sale is not simple
+
+A portfolio screen shows a single average cost. The tax result depends on which units were sold. Different purchases have different acquisition dates, prices, currencies, fees, reinvested distributions, corporate actions, and inherited or transferred basis. The applicable matching and holding-period rules vary sharply by jurisdiction.
+
+A clean ledger is not administrative trivia. It is evidence for a tax calculation, and it is a way to avoid selling the wrong economic exposure.
+
+## What a tax lot is
+
+A tax lot is a group of units acquired together, with a common acquisition date and cost basis. When units are sold, the tax result depends on which lots are treated as sold. In some systems the investor can choose specific lots. In others, lots are matched chronologically or pooled.
+
+The choice can change the gain or loss, the holding period, and the tax rate. It can also change the economic exposure that remains, because different lots may have been acquired at different prices and in different circumstances.
+
+## The facts that must be recorded
+
+For each purchase, record the date, quantity, price, commission, currency, exchange rate, account, reinvestment, split, merger, transfer, and adjusted cost basis. Broker statements should be kept, but the broker's basis should not be assumed complete after a transfer, a cross-border move, or a corporate action.
+
+Corporate actions change the basis. A split changes the number of units and the cost per unit. A merger changes the identity of the holding. A transfer between accounts may reset or preserve the basis, depending on the jurisdiction. A cross-border move may change the tax residence and the applicable rules.
+
+## Matching rules
+
+Some systems match specific lots, allowing the investor to choose which units are sold. Others use a pooled or chronological method, in which the earliest units are treated as sold first. The method determines the gain or loss and the holding period.
+
+"I sold the shares bought last year" may not be legally meaningful in a jurisdiction that uses a pooled method. The investor should identify which method applies before selling, not after.
+
+## The non-market items
+
+Capital gains interact with losses, income thresholds, holding periods, residence, trusts, retirement accounts, and tax-advantaged wrappers. Transaction fees, withholding, currency conversion, and dividend reinvestment can change the basis.
+
+A rule from an online forum should not be applied without matching the account type and the tax residence. The same transaction can be treated differently in different accounts and different jurisdictions.
+
+## Worked scenario: three purchases and a partial sale
+
+An investor buys the same fund three times at different prices. A partial sale occurs during a currency move. The screen shows one average cost. A specific-lot method and a pooled method produce different gains.
+
+The right answer requires the local tax method and complete records. The example is useful for identifying missing documents, not for calculating a personal liability.
+
+## Estimating the tax before selling
+
+Before selling, estimate the proceeds, the basis, the gain or loss, the tax reserve, and the portfolio effect. If the sale is for rebalancing, compare the tax cost with the concentration risk being reduced. A sale that reduces risk but creates a large tax bill may not be the right trade.
+
+## When to use a tax professional
+
+Use a tax professional for cross-border holdings, inherited assets, employee equity, business sales, trusts, large losses, or a transaction that could change a tax bracket. These situations involve rules that are difficult to apply correctly without advice.
+
+## The practical sequence
+
+Reconcile the ledger, identify the rule, model the cash tax, then decide whether the investment trade still serves its purpose. The ledger comes first, because every later step depends on it.
+
+## Common mistakes
+
+The most common mistakes are assuming that the broker's basis is complete, ignoring corporate actions, applying a rule from another jurisdiction, selling without estimating the tax, and failing to keep trade confirmations. Each is avoidable by maintaining the ledger as a matter of routine.
+
+## The decision rule
+
+Build the ledger before the sale. Record every lot, identify the matching rule, model the cash tax, and then decide. A sale decision that looks simple on a screen can be complex in the tax calculation, and the ledger is what makes it manageable.`,
+  },
+  {
+    slug: 'total-cost-investing-fee-drag',
+    title: 'Total Cost of Investing: The Fee You See Is Not the Whole Cost',
+    category: 'finance',
+    summary: 'How fund charges, spreads, platform fees, advice, tax, currency conversion, and tracking quality combine into an investment’s real cost.',
     minutes: 9,
     updated: '2026-12-15',
-    body: `“Three to six months” is a starting phrase, not a calculation. The right emergency reserve depends on how quickly income could fall, how many people rely on it, how flexible expenses are, and which risks insurance or other resources actually cover.
+    body: `An expense ratio is one input, not a complete cost comparison. The total cost of owning an investment can include fund charges, platform fees, advice, bid-ask spread, market impact, tax leakage, currency conversion, account administration, and the cost of implementing or rebalancing the strategy.
 
-Start with essential monthly spending, not every current purchase. Include housing, utilities, food, transport, minimum debt payments, insurance, medication, childcare, and the costs required to keep earning. Then decide how many months would be needed in a realistic disruption.
+A cheaper product can be more expensive in practice if it tracks poorly, is difficult to trade, creates avoidable tax, or causes the investor to abandon the plan.
 
-## Adjust for the household's risk
+## Build a cost stack
 
-A salaried household with two independent incomes, strong benefits, low debt, and a short job-search period may need a smaller cash reserve than a single freelancer with variable clients, dependants, or a long professional re-entry period. A homeowner with a high deductible or an old vehicle may need a separate sinking fund.
+Record recurring percentage fees, fixed fees, transaction costs, spread, currency conversion, performance fees, advice remuneration, tax on distributions, and exit charges. Convert fixed fees into a percentage at the current balance, then stress the balance at a smaller and larger size. A 120 annual fee is material on a small account and less material on a large one, but the decision also depends on service.
 
-Do not count money that is locked, volatile, earmarked for tax, or needed for a known bill. A credit line can be a backup, but it is not the same as cash because it can be reduced or unavailable during a crisis.
+Check whether returns are before or after fees, whether the benchmark includes dividends, and whether the product’s structure creates withholding or tax differences. Compare like with like.
 
-## Use layers instead of one target
+## Measure implementation quality
 
-Create a quick-access buffer for small surprises, a core reserve for income disruption, and separate sinking funds for predictable irregular costs. This prevents a dental bill or annual insurance renewal from consuming the money intended for a long job search.
+Review tracking difference, liquidity, dealing frequency, settlement, cash drag, securities lending, and the ease of rebalancing. A fund that is cheap but has a wide spread may cost more for a small or frequent investor. A managed service may add value through tax, behaviour, or planning; it should be assessed by the service actually delivered.
 
-Review the target after a move, new dependent, job change, debt payoff, benefit change, or insurance renewal. Hold the reserve where it is safe, accessible, and not exposed to unnecessary market risk. Consider taxes and account protection rules in your location.
+Do not annualise a one-off entry cost without considering the holding period, and do not assume a zero-commission platform is free.
 
-A good emergency fund is not the largest possible balance. It is enough accessible money to buy time without forcing a bad sale, expensive borrowing, or an unsafe decision.
+## Work a fee-drag illustration
 
-## Work a reserve calculation
+A 0.60 percent total annual cost on 50,000 is 300 in the first year before compounding. If the balance grows, the currency amount grows too. A 0.20 percent product may save money, but only if it provides the same exposure, access, tax treatment, tracking quality, and investor discipline. The illustration is not a return forecast.
 
-If essential monthly spending is 3,800 and a realistic job disruption could last five months, the core reserve begins at 19,000. That figure may need adjustment for a second income, severance, benefits, dependants, or a business with seasonal revenue. A separate 2,000 vehicle or insurance deductible reserve should not be counted twice as part of the 19,000 unless the household has decided which risk takes priority.
+Create a comparison table with current balance, five-year balance scenarios, fixed fees, percentage fees, trading assumptions, and service. Show the uncertainty instead of pretending that one decimal place makes the decision precise.
 
-Run three tests: income stops for one month, a high deductible arrives during unemployment, and a household member needs urgent travel or care. Record which account pays, how quickly it is available, and what remains. Recalculate after debt payoff, a move, a new child, a job change, or a change in insurance limits.
+## Decide by role
 
-## Set a floor and a refill rule
+A low-cost broad exposure may deserve a simple comparison. A complex or advice-led product needs a broader review of governance, suitability, tax, and service. Recheck the total cost after a platform change, fund merger, balance increase, or move between tax jurisdictions.
 
-Write the minimum balance that should remain after a withdrawal and the event that would trigger a refill. For example, an emergency car repair may use the quick-access layer, while job loss uses the core reserve. If both occur together, the household needs a priority order rather than a promise to maintain every target.
+## Why the expense ratio is not enough
 
-Check how long money can remain accessible if a bank account is restricted, a transfer is delayed, or a benefit payment is late. A reserve is useful only when the household knows which account to use first and how it will be rebuilt afterward.`,
-  },
-  {
-    slug: 'sinking-funds-irregular-expenses',
-    title: 'Sinking Funds: Turn Predictable “Surprises” Into Planned Bills',
-    category: 'finance',
-    summary: 'How to separate annual, seasonal, and repair costs from emergencies so one large bill does not derail the monthly budget.',
-    minutes: 8,
-    updated: '2026-12-15',
-    body: `A sinking fund is money set aside gradually for a cost that is not monthly but is reasonably predictable. Insurance renewals, school costs, vehicle maintenance, gifts, annual software, professional fees, and home repairs may be irregular without being emergencies.
+An expense ratio is the most visible cost of an investment, and the easiest to compare. It is also only one part of the total cost. A product with a low expense ratio can be expensive in practice if it tracks poorly, is difficult to trade, creates avoidable tax, or causes the investor to abandon the plan.
 
-When every large bill is called an emergency, the budget cannot show what is already coming. A sinking fund turns an annual cost into a smaller recurring transfer.
+The total cost includes fund charges, platform fees, advice, bid-ask spread, market impact, tax leakage, currency conversion, account administration, and the cost of implementing or rebalancing the strategy. Each should be recorded.
 
-## Build the fund from evidence
+## Building the cost stack
 
-Look at the last twelve to twenty-four months of statements. Record the date, amount, and category for each irregular expense. If a cost is new, use a conservative estimate and write the assumption. Divide the target by the number of pay periods before it is needed, then add a small margin only when the uncertainty is real.
+Record recurring percentage fees, fixed fees, transaction costs, spread, currency conversion, performance fees, advice remuneration, tax on distributions, and exit charges. Convert fixed fees into a percentage at the current balance, then stress the balance at a smaller and larger size.
 
-Keep tax reserves, emergency money, and sinking funds separate. A labelled account or a clear tracking sheet is enough; several bank accounts are optional. The important feature is that the balance has a job.
+A fixed fee of 120 per year is material on a small account and less material on a large one. But the decision also depends on the service provided. A fee that buys tax management, behavioural support, or planning may be worth it. A fee that buys nothing is not.
 
-## Prioritise the calendar
+## Like with like
 
-Fund costs by consequence and date. A payment that protects housing, transport, insurance, or a legal obligation may come before a discretionary event. If two expenses collide, change the plan early rather than borrowing at the deadline.
+Check whether returns are before or after fees, whether the benchmark includes dividends, and whether the product's structure creates withholding or tax differences. A comparison between a fund that distributes income and a fund that accumulates it is not a like-for-like comparison. A comparison between a fund in one tax wrapper and a fund in another is not either.
 
-When the bill arrives, record the actual amount and reset the next target. If a repair fund repeatedly runs out, the issue may be an unrealistic estimate, a maintenance problem, or a need to change the asset.
+## Implementation quality
 
-## Keep the system honest
+Review tracking difference, liquidity, dealing frequency, settlement, cash drag, securities lending, and the ease of rebalancing. A fund that is cheap but has a wide spread may cost more for a small or frequent investor. The spread is paid on every trade, and it can exceed the saving from a lower expense ratio.
 
-Do not use a sinking fund balance to justify a purchase that belongs to another category. Review the calendar monthly and before large spending. After a move, job change, new vehicle, or new policy, add the related costs immediately.
+Tracking difference is the difference between the fund's return and the benchmark's return. A fund that tracks poorly may cost more than its expense ratio suggests, because the investor is not receiving the exposure they paid for.
 
-The result is not a perfect forecast. It is a budget that distinguishes “unexpected” from “unplanned,” giving the household a better chance of paying normal life costs without expensive credit.
+## The behavioural cost
 
-## Add a confidence range
+The most expensive cost is often the one that does not appear in any fee schedule: abandoning the plan. A product that is cheap but difficult to hold, or a strategy that the investor cannot follow, can cost far more than a fee difference. The cost of a plan that is abandoned is the return that was not earned.
 
-For each fund, record a low estimate, likely estimate, and high estimate. Use the likely figure for the normal transfer and set a review date for the high-risk categories. If the high estimate would make the plan impossible, decide early whether to reduce the expense, extend the timeline, or build a separate reserve.
+This is not an argument for paying high fees. It is an argument for assessing the total cost, including the cost of implementation and the likelihood of staying with the plan.
 
-When a bill is paid, compare the estimate with the actual invoice and record the reason for the difference. A repair fund that is repeatedly short may reveal a maintenance problem or an asset that is too expensive to keep, not merely a need to transfer more money.`,
-  },
-  {
-    slug: 'paycheck-withholding-checkup',
-    title: 'A Paycheck Withholding Checkup After a Major Life Change',
-    category: 'finance',
-    summary: 'What to review after a raise, second job, marriage, move, or new benefit so take-home pay and tax planning do not drift apart.',
-    minutes: 9,
-    updated: '2026-12-15',
-    body: `A change in salary does not always change take-home pay in the way you expect. Payroll withholding, benefits, pension contributions, tax codes, bonuses, and a second job can all alter the amount deposited. A large refund or a surprise bill may signal that the settings no longer match the household's situation.
+## Worked scenario: the fee-drag illustration
 
-The correct form and rules depend on your country and employer. This is a review method, not a promise that a particular adjustment will produce a particular result.
+A total annual cost of 0.60 percent on 50,000 is 300 in the first year before compounding. If the balance grows, the currency amount grows too. A product costing 0.20 percent may save money, but only if it provides the same exposure, access, tax treatment, tracking quality, and investor discipline.
 
-## List every income stream
+The illustration is not a return forecast. It is a way to make the cost visible.
 
-Gather recent payslips, year-to-date totals, benefit statements, side-income records, and the previous tax notice if available. Separate regular pay, overtime, commission, bonus, taxable benefits, and reimbursement. Note whether a partner's income or a new job changes the household calculation.
+## The comparison table
 
-Check the pay period, gross pay, deductions, withholding, retirement or pension contributions, insurance premiums, and net pay. Compare two ordinary payslips rather than using an unusually high bonus as the baseline.
+Create a table with the current balance, five-year balance scenarios, fixed fees, percentage fees, trading assumptions, and service. Show the uncertainty instead of pretending that one decimal place makes the decision precise.
 
-## Ask what changed
+The table should also include the tax effect, because a product that creates avoidable tax may be more expensive than a product with a higher fee but a better tax treatment.
 
-After a raise, determine whether the marginal tax effect and benefit deductions match expectations. After a marriage, separation, move, or new dependent, check whether the required declarations or tax code need updating. After starting a second job, look for duplicated allowances or insufficient withholding.
+## Deciding by role
 
-Keep a note of the payroll contact, effective date, and confirmation number for any change. Do not rely on a verbal promise that a correction will appear later.
+A low-cost broad exposure may deserve a simple comparison. A complex or advice-led product needs a broader review of governance, suitability, tax, and service. The more complex the product, the less adequate a fee comparison alone.
 
-## Build a cash buffer for uncertainty
+Recheck the total cost after a platform change, a fund merger, a balance increase, or a move between tax jurisdictions. Costs change, and a comparison that was correct three years ago may no longer be correct.
 
-If the final tax result is unclear, reserve part of variable income until the position is confirmed. Do not spend a refund before checking whether it reflects a one-off adjustment. Ask a qualified tax professional about complex cross-border work, equity compensation, self-employment, or multiple jurisdictions.
+## Common mistakes
 
-A withholding checkup is successful when the payslip is understood, the household knows which assumptions it is using, and the next review date is on the calendar.
+The most common mistakes are comparing expense ratios only, ignoring the spread, ignoring the tax effect, annualising a one-off cost without considering the holding period, and assuming that a zero-commission platform is free. Each is avoidable by building the full cost stack.
 
-## Reconcile the year-to-date position
+## The decision rule
 
-Compare year-to-date gross income and withholding with the expected full-year amounts, but do not project a bonus or commission as guaranteed. Separate a payroll correction from a genuine change in the tax position. If the result is uncertain, keep the difference in a reserve until an official calculation or qualified adviser clarifies it.
-
-Save the old and new payroll forms, effective dates, payslips, and written confirmation. This creates an audit trail if the change appears on the wrong pay period or a second employer uses outdated information.`,
-  },
-  {
-    slug: 'debt-avalanche-vs-snowball',
-    title: 'Debt Avalanche vs Snowball: Pick a Repayment Rule You Will Follow',
-    category: 'finance',
-    summary: 'A practical comparison of interest-first and balance-first debt repayment, with safeguards for cash flow and overdue accounts.',
-    minutes: 9,
-    updated: '2026-12-15',
-    body: `The debt avalanche directs extra money to the highest interest rate while minimum payments continue elsewhere. The debt snowball directs extra money to the smallest balance first. The avalanche can reduce interest mathematically; the snowball can create an early win that makes the routine easier to maintain.
-
-Neither strategy works if minimum payments are missed, essential bills are underfunded, or the debt keeps growing. The first job is stability, then a clear extra-payment rule.
-
-## Make a complete debt list
-
-Record the balance, annual rate, minimum payment, due date, fees, promotional period, security, and whether the rate can change. Include buy-now-pay-later plans, overdrafts, tax debt, and family loans where they affect cash flow. Do not compare only the advertised rate; note the cost of late payment and lost discounts.
-
-Keep a small cash buffer if a surprise expense would otherwise create new debt. Paying every spare dollar to debt while leaving no cash for rent or transport can restart the cycle.
-
-## Choose and automate
-
-Use the avalanche if interest savings and precision motivate you. Use the snowball if eliminating accounts will reduce stress and make the plan sustainable. A hybrid is valid: clear an urgent overdue account, then follow one method consistently.
-
-Set the extra payment after payday, but review it before a variable-income month. When one account is cleared, roll its old payment into the next target rather than absorbing it into lifestyle spending.
-
-Ask lenders about hardship support, lower-rate options, or a payment arrangement before missing a due date. Be cautious with consolidation: compare total repayment, fees, security, term, and the behaviour that caused the balance. The best method is the one that lowers the balance without creating a new crisis.
-
-## Add a stop-loss rule
-
-Before making an extra payment, confirm that rent, utilities, minimum payments, required insurance, and a small cash buffer are funded. If a new balance appears for two consecutive months, pause the extra payment and investigate the cause instead of treating the plan as a test of willpower.
-
-Review the plan after a rate change, missed payment, new debt, or income reduction. A lender may offer hardship support before an account becomes overdue; asking early usually creates more options than waiting until collection activity begins. Keep the chosen order visible so every extra payment follows the same rule.`,
+The fee you see is not the whole cost. Build the stack, compare like with like, measure implementation quality, and include the behavioural cost. Then decide by the role the product plays in the plan.`,
   },
 ];
