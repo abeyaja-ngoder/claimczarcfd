@@ -1,151 +1,381 @@
 export default [
   {
-    slug: 'bond-duration-rate-risk',
-    title: 'Bond Duration in Plain English: Why Rate Changes Move Prices',
+    slug: 'thin-credit-file-lender-screening',
+    title: 'A Thin Credit File: Proving Affordability Without Applying Everywhere',
     category: 'finance',
-    summary: 'A practical explanation of duration, interest-rate sensitivity, maturity, and why a bond fund is not the same as a cash account.',
+    summary: 'How newcomers, young adults, and people with limited borrowing history can build an evidence file while limiting unnecessary hard searches and risk.',
     minutes: 9,
     updated: '2026-12-15',
-    body: `Bond prices and market interest rates generally move in opposite directions. When new bonds offer higher rates, an older bond with a lower coupon may be worth less in the market. Duration is a way to estimate how sensitive a bond or bond fund may be to a change in rates.
+    body: `A thin credit file means a lender has limited information about how an applicant manages credit. It is not automatically a poor credit history, but it can make automated decisions less certain. Different countries use different bureaus, scoring models, data sources, and consumer rights, so the first step is to understand the local system rather than assume a familiar score travels across borders.
 
-It is not a promise of return and it does not capture every risk. Credit quality, defaults, inflation, fees, currency, and reinvestment can also affect results.
+The objective is not to manufacture a score quickly. It is to correct records, establish affordable payment history, and avoid taking unsuitable credit merely to create activity.
 
-## Maturity is not duration
+## Verify the file first
 
-Maturity is when the bond is due to repay principal. Duration reflects the timing of the bond's cash flows and can be shorter or longer than the simple maturity. A fund has no single maturity in the same way an individual bond does; its duration changes as the holdings and market change.
+Obtain the relevant credit reports through an official or reputable channel and check identity details, addresses, accounts, enquiries, defaults, and duplicate records. Dispute inaccurate information using the bureau’s formal process and keep the case number. A thin file and an incorrect file require different responses.
 
-A longer-duration portfolio may move more when rates change. That can matter if money is needed soon, even if the investor plans to hold for years. A short-term bond fund can still lose value, and a bond held to maturity can still face issuer risk.
+Ask prospective lenders whether an application creates a hard search, how long it remains visible, and whether they offer an eligibility check. Multiple applications can create cost, stress, or additional enquiries without improving approval odds.
 
-## Match the tool to the need
+## Build alternative evidence
 
-Separate cash needed for bills from money invested for a longer horizon. Read the fund fact sheet for duration, average credit quality, fees, yield, and concentration. Do not compare a deposit rate with a fund distribution as if they carry the same protection or volatility.
+Where permitted, assemble proof of income, stable housing payments, utilities, savings, employment, immigration or residency status, and existing obligations. Some lenders consider bank statements or rent evidence; others do not. Do not send sensitive documents to an unverified intermediary.
 
-Use a small rate-change stress test: what would a two-point rise or fall mean for the approximate price sensitivity, and would you need to sell during that period? The result is an illustration, not a forecast.
+Use one affordable product only if the terms are understandable and the payments fit the conservative budget. Pay on time, keep utilisation manageable where the local model considers it, and avoid carrying interest simply to create a history.
 
-The key question is not whether rates will move next. It is whether the investment's timing, risk, and access match the date the money may be needed.
+## Work a screening scenario
 
-## Use a liability-date test
+A recent arrival may have steady income but no local borrowing record. Applying to six lenders may produce several searches while the underlying uncertainty remains. A better sequence may be to verify the report, ask one or two providers about eligibility, prepare evidence, and compare total cost and security before applying.
 
-List the date and amount of the next three withdrawals the portfolio may need to fund. Compare those dates with duration, liquidity, and the chance that a sale would occur after a rate shock. Money needed soon should not depend on a long-duration holding recovering on schedule.
+The approval decision belongs to the lender. A broker or adviser should explain remuneration and data sharing, not promise an outcome.
 
-Separate the interest-rate question from the credit question. A high-quality bond can fall in price when rates rise, while a lower-quality bond can face default or spread risk even if rates are unchanged. Read the product document and do not treat an estimated yield as a protected return.`,
+## Review slowly
+
+Track application date, lender, search type, result, terms, and reason for stopping. Reassess after the file has had time to update. Credit history is a by-product of sustainable financial behaviour, not a product to purchase at any price.
+
+## What a thin file means
+
+A thin credit file means that a lender has limited information about how an applicant manages credit. It is not automatically a poor credit history. It may simply mean that the applicant is new to the country, young, or has not borrowed before.
+
+The consequence is uncertainty. An automated decision system has less data to work with, and may decline an application that a human would approve. The applicant's task is to reduce the uncertainty by providing evidence and by building a record.
+
+## The local system comes first
+
+Different countries use different bureaus, scoring models, data sources, and consumer rights. A score from one country does not travel to another. The first step is to understand the local system: which bureaus hold the data, how to obtain a report, how to dispute an error, and what rights the consumer has.
+
+The report should be obtained through an official or reputable channel. Identity details, addresses, accounts, enquiries, defaults, and duplicate records should be checked. Inaccurate information should be disputed through the bureau's formal process, and the case number kept.
+
+A thin file and an incorrect file require different responses. An incorrect file should be corrected. A thin file should be built.
+
+## Hard searches and the cost of applying everywhere
+
+Ask prospective lenders whether an application creates a hard search, how long it remains visible, and whether they offer an eligibility check. Multiple applications can create cost, stress, or additional enquiries without improving approval odds.
+
+Applying to many lenders at once is a common error. It produces several searches while the underlying uncertainty remains. Each search is recorded, and a pattern of searches may itself be treated as a risk signal.
+
+A better sequence is to verify the report, ask one or two providers about eligibility, prepare the evidence, and compare total cost and security before applying. The number of applications should be small and deliberate.
+
+## Building alternative evidence
+
+Where permitted, assemble proof of income, stable housing payments, utilities, savings, employment, immigration or residency status, and existing obligations. Some lenders consider bank statements or rent evidence; others do not.
+
+Sensitive documents should not be sent to an unverified intermediary. The lender's identity and the purpose of the data should be confirmed before documents are provided.
+
+## Using one affordable product
+
+Use one affordable product only if the terms are understandable and the payments fit the conservative budget. Pay on time. Keep utilisation manageable where the local model considers it. Avoid carrying interest simply to create a history.
+
+Credit history is a by-product of sustainable financial behaviour, not a product to purchase at any price. Taking unsuitable credit to create activity is counterproductive.
+
+## Worked scenario: the recent arrival
+
+A recent arrival has steady income but no local borrowing record. Applying to six lenders produces several searches while the underlying uncertainty remains. A better sequence is to verify the report, ask one or two providers about eligibility, prepare the evidence, and compare total cost and security before applying.
+
+The approval decision belongs to the lender. A broker or adviser should explain remuneration and data sharing, not promise an outcome.
+
+## Tracking the applications
+
+Track the application date, the lender, the search type, the result, the terms, and the reason for stopping. Reassess after the file has had time to update. The record of applications is itself useful evidence of a deliberate approach.
+
+## Common mistakes
+
+The most common mistakes are assuming that a score travels across borders, applying to many lenders at once, sending documents to unverified intermediaries, taking unsuitable credit to create a history, and failing to check the report for errors. Each is avoidable by understanding the local system first.
+
+## The decision rule
+
+Verify the file, correct errors, build alternative evidence, apply to a small number of lenders, and use one affordable product. Credit history is built slowly, by sustainable behaviour, not by applying everywhere.`,
   },
   {
-    slug: 'index-fund-tracking-difference',
-    title: 'Index Fund Tracking Difference: The Return You Do Not See in the Index Name',
+    slug: 'estate-liquidity-tax-debt-timing',
+    title: 'Estate Liquidity: Paying Debts and Costs Before Assets Can Be Transferred',
     category: 'finance',
-    summary: 'How fees, taxes, trading, sampling, cash, and index changes can make an index fund perform differently from its benchmark.',
-    minutes: 8,
+    summary: 'Why an apparently wealthy estate can face a cash shortage when taxes, debts, administration costs, and illiquid assets arrive on different timelines.',
+    minutes: 10,
     updated: '2026-12-15',
-    body: `An index fund aims to follow a benchmark, not to reproduce a headline return perfectly. The gap between the fund's result and the index can come from management fees, transaction costs, taxes, cash holdings, trading timing, sampling, corporate actions, and the exact share class or benchmark definition.
+    body: `Estate planning is partly a liquidity problem. A person may own valuable property, a private business, or investments that cannot be sold immediately, while debts, taxes, funeral costs, administration fees, and household expenses become due. The legal authority to access or sell assets may also be delayed.
 
-A fund can underperform by a small amount in one period and still be doing its job. A persistent or unexpectedly large difference deserves investigation.
+The rules differ by jurisdiction, ownership structure, beneficiary designation, and asset type. The planning question is not only who receives value, but how the estate funds the path to transfer.
 
-## Compare the same measurement
+## Map ownership and timing
 
-Use the fund's published performance after fees and compare it with the benchmark over the same dates and currency. Check whether the index is price return or total return, whether dividends are reinvested, and whether the fund reports before or after tax. A different currency can create a difference that is not a manager decision.
+List each asset, owner, beneficiary route, marketability, debt attached, and likely transfer time. Separate jointly held assets, nominated accounts, trusts, business interests, property, private loans, and personal effects. Do not assume the will controls every account.
 
-Look for tracking difference across several years, not a single month. Review expense ratio, turnover, securities lending policy, replication method, fund size, bid-ask spread, and tax treatment. A very low fee is not the only cost if the fund is hard to trade or has an unsuitable structure.
+Then list obligations: secured and unsecured debt, taxes, utility bills, care costs, funeral expenses, professional fees, insurance premiums, and maintenance. Identify which funds are available immediately and who can legally access them.
 
-## Avoid false precision
+## Stress the cash gap
 
-The benchmark is a comparison tool, not a guarantee. An index can change its constituents and rules. A fund can lag in rising markets and appear to beat in falling markets simply because of cash, timing, or measurement dates.
+Run a scenario where property cannot be sold for six months, a business valuation is disputed, and tax is due earlier than expected. Record the cash needed each month and the source that pays it. A family loan or asset sale may be possible, but relying on an uncommitted source creates risk.
 
-Before choosing, write the target exposure, account type, total cost, tax treatment, access, and role in the portfolio. The best comparison is consistent, long-term, and based on the product document rather than the marketing name.
+Life insurance, joint ownership, a designated account, or a reserve may improve liquidity, but each has legal, tax, ownership, and creditor implications. Use a qualified local estate or tax adviser for the structure.
 
-## Diagnose a persistent gap
+## Work a simple example
 
-If the difference is larger than expected, check definitions before blaming management. Confirm the benchmark, dates, currency, distribution treatment, fees, tax, cash drag, corporate actions, and whether the fund used full replication or sampling. Compare several periods and the same share class.
+An estate may contain a 700,000 property and 60,000 of liquid assets, with 90,000 of debt, taxes, and administration costs due before the property can be transferred. The net value can be positive while the estate still faces a 30,000 timing gap. The figures illustrate the problem; local law determines what must be paid and when.
 
-Record whether the gap affects the product's intended role. A small difference may be acceptable for broad exposure, while a larger cost or trading spread may matter for a short-term or tightly constrained strategy. Do not choose from a single period of outperformance.`,
+Create an executor pack with current statements, policy details, account contacts, digital-access instructions, and the location of originals. Protect it from unauthorised access and review it after a move, relationship change, business transaction, or new borrowing.
+
+## Decision rule
+
+Treat liquidity as a design requirement. The best plan identifies who can act, which funds are accessible, what costs arrive first, and which professional must be consulted before a transfer, sale, gift, or beneficiary change.
+
+## Why an estate can be wealthy and illiquid
+
+Estate planning is partly a liquidity problem. A person may own valuable property, a private business, or investments that cannot be sold immediately, while debts, taxes, funeral costs, administration fees, and household expenses become due. The legal authority to access or sell assets may also be delayed.
+
+The rules differ by jurisdiction, ownership structure, beneficiary designation, and asset type. The planning question is not only who receives value, but how the estate funds the path to transfer.
+
+## Mapping ownership and timing
+
+List each asset, its owner, the beneficiary route, its marketability, the debt attached, and the likely transfer time. Separate jointly held assets, nominated accounts, trusts, business interests, property, private loans, and personal effects. Do not assume that the will controls every account.
+
+Then list the obligations: secured and unsecured debt, taxes, utility bills, care costs, funeral expenses, professional fees, insurance premiums, and maintenance. Identify which funds are available immediately and who can legally access them.
+
+## The cash gap
+
+Run a scenario where property cannot be sold for six months, a business valuation is disputed, and tax is due earlier than expected. Record the cash needed each month and the source that pays it. A family loan or an asset sale may be possible, but relying on an uncommitted source creates risk.
+
+The cash gap is the difference between the obligations that are due and the funds that are accessible. It can exist in an estate with a large net value.
+
+## Worked scenario: the property and the timing gap
+
+An estate contains a 700,000 property and 60,000 of liquid assets, with 90,000 of debt, taxes, and administration costs due before the property can be transferred. The net value is positive. The estate still faces a 30,000 timing gap.
+
+The figures illustrate the problem. Local law determines what must be paid and when. The gap is a timing problem, not a value problem.
+
+## Improving liquidity
+
+Life insurance, joint ownership, a designated account, or a reserve may improve liquidity. Each has legal, tax, ownership, and creditor implications. A qualified local estate or tax adviser should be used for the structure.
+
+The objective is to ensure that funds are accessible when obligations fall due. A reserve that is accessible immediately is more useful than a larger amount that is locked in an illiquid asset.
+
+## The executor pack
+
+Create an executor pack with current statements, policy details, account contacts, digital-access instructions, and the location of originals. Protect it from unauthorised access. Review it after a move, a relationship change, a business transaction, or new borrowing.
+
+The pack should allow the executor to act without having to reconstruct the estate from scratch. It should be current, complete, and secure.
+
+## Common mistakes
+
+The most common mistakes are assuming that the will controls every account, ignoring the timing of obligations, relying on an uncommitted source of funds, failing to identify who can legally act, and not maintaining an executor pack. Each is avoidable by mapping ownership and timing.
+
+## The decision rule
+
+Treat liquidity as a design requirement. Identify who can act, which funds are accessible, what costs arrive first, and which professional must be consulted before a transfer, sale, gift, or beneficiary change.`,
   },
   {
-    slug: 'retirement-beneficiary-checkup',
-    title: 'The Retirement Beneficiary Checkup: A Small Form With a Big Consequence',
+    slug: 'pension-transfer-red-flags',
+    title: 'Pension Transfers: Compare the Benefits You Give Up, Not Just the New Fee',
     category: 'finance',
-    summary: 'How to review beneficiary designations after marriage, divorce, children, relocation, or a job change without assuming a will controls the account.',
-    minutes: 8,
+    summary: 'A due-diligence framework for assessing guaranteed benefits, investment risk, fees, adviser incentives, scams, and irreversible transfer decisions.',
+    minutes: 11,
     updated: '2026-12-15',
-    body: `A beneficiary designation can determine who receives money from a pension, retirement account, insurance contract, or investment product. In many systems, the provider follows its valid form even when a will says something different, though local law and account type control.
+    body: `A pension or retirement transfer can change guarantees, inflation protection, survivor benefits, investment risk, tax treatment, access rules, and who bears the cost of longevity. A lower visible fee or attractive illustration does not establish that a transfer is suitable. In some systems, giving up a defined benefit or protected right is difficult or impossible to reverse.
 
-A form completed years ago can contain an ex-partner, an outdated address, a deceased person, or percentages that no longer reflect the family's plan.
+The correct comparison is between the old promise and the new contract across scenarios, not between two marketing summaries.
 
-## Review every account separately
+## Inventory the surrendered benefit
 
-List the provider, account type, primary beneficiary, contingent beneficiary, percentage, date last confirmed, and any special rules. Check whether the form distinguishes between individuals, estates, trusts, and organisations. A minor beneficiary may require a guardian or trust arrangement that needs local advice.
+Record guaranteed income, indexation, survivor or dependant benefit, retirement age, early-retirement terms, inflation basis, commutation options, insolvency protection, and any valuable embedded rights. Ask what assumptions were used to calculate the transfer value and whether the value expires.
 
-After marriage, divorce, separation, birth, adoption, death, or a job change, request the current form and review it directly with the provider. Do not assume a payroll portal or old PDF is the active record.
+For the receiving product, record charges, investment menu, advice remuneration, platform structure, withdrawal rules, death benefits, guarantees, and the risk of running out of money. A transfer can improve flexibility while reducing certainty; both facts must be visible.
 
-## Confirm the result
+## Test the adviser and the evidence
 
-Submit changes through the official provider channel and save confirmation. Ask what happens if a beneficiary dies first, whether the designation is revocable, and whether a spouse or legal rule limits the choice. Keep personal details secure and tell a trusted person where the records are held.
+Verify authorisation with the relevant regulator and ask who pays the adviser, product provider, introducer, or platform. Be cautious when a recommendation depends on unusually high returns, urgency, a cold call, a “guaranteed” offshore opportunity, or a request to move money before independent checks.
 
-Beneficiary planning is not only about naming someone. It is about the transfer route, tax treatment, timing, and whether the recipient can manage the money. A qualified local adviser can help with trusts, blended families, incapacity, and cross-border assets.
+Request a written suitability analysis that explains why the old benefit is unsuitable, how the new plan handles inflation and longevity, what happens in poor markets, and how the household will manage withdrawals.
 
-Schedule a review annually and after every major family or employment change. Ten minutes of checking can prevent a conflict that is much harder to fix later.
+## Work a scenario set
 
-## Check the transfer failure cases
+Compare a long life, early death, high inflation, poor market returns, early retirement, and a need for a large lump sum. Show income, liquidity, fees, tax, survivor outcome, and the probability that a guarantee is lost. A single projected return is not an adequate comparison.
 
-Ask the provider what happens if a primary beneficiary dies first, all beneficiaries are missing, percentages do not total correctly, or the account owner becomes incapacitated. A designation can be valid yet still produce an outcome the household did not intend. Record the provider's answer and obtain local advice for minors, trusts, blended families, or cross-border assets.
+Do not sign an irrevocable transfer during a sales call. Take time, verify the firm, obtain independent advice where required, and preserve all documents.
 
-Do not send a beneficiary change to an old employer address or rely on a portal status without confirmation. Save the submitted form, confirmation date, and active record reference, then tell a trusted person where the confirmation is stored.`,
+## Decision rule
+
+Proceed only when the surrendered benefits, replacement risks, conflicts, costs, and legal protections are understood by the person who bears the outcome. If the analysis cannot explain what happens in an adverse scenario, it is not complete enough for an irreversible transfer.
+
+## What a transfer changes
+
+A pension or retirement transfer changes more than the account. It can change guarantees, inflation protection, survivor benefits, investment risk, tax treatment, access rules, and who bears the cost of longevity.
+
+A lower visible fee or an attractive illustration does not establish that a transfer is suitable. In some systems, giving up a defined benefit or a protected right is difficult or impossible to reverse. The decision should be treated as irreversible unless the contrary is established.
+
+## Inventorying the surrendered benefit
+
+Record the guaranteed income, the indexation, the survivor or dependant benefit, the retirement age, the early-retirement terms, the inflation basis, the commutation options, the insolvency protection, and any valuable embedded rights. Ask what assumptions were used to calculate the transfer value and whether the value expires.
+
+The surrendered benefit is the benchmark. The new product must be compared with it, not with a marketing summary.
+
+## The receiving product
+
+For the receiving product, record the charges, the investment menu, the advice remuneration, the platform structure, the withdrawal rules, the death benefits, the guarantees, and the risk of running out of money. A transfer can improve flexibility while reducing certainty. Both facts must be visible.
+
+The new product should be assessed across scenarios, not on a single projected return. The scenarios include a long life, an early death, high inflation, poor market returns, early retirement, and a need for a large lump sum.
+
+## Testing the adviser
+
+Verify authorisation with the relevant regulator. Ask who pays the adviser, the product provider, the introducer, and the platform. Be cautious when a recommendation depends on unusually high returns, urgency, a cold call, a guaranteed offshore opportunity, or a request to move money before independent checks.
+
+The adviser should be asked to explain, in writing, why the old benefit is unsuitable, how the new plan handles inflation and longevity, what happens in poor markets, and how the household will manage withdrawals. If the analysis cannot explain what happens in an adverse scenario, it is not complete enough for an irreversible transfer.
+
+## Red flags
+
+The red flags are well known: unsolicited contact, unusually high projected returns, urgency, a request to move money before independent checks, an offshore or unregulated product, a guaranteed return, and pressure not to take independent advice. Any one of these should stop the process.
+
+## The scenario set
+
+Compare a long life, an early death, high inflation, poor market returns, early retirement, and a need for a large lump sum. Show the income, the liquidity, the fees, the tax, the survivor outcome, and the probability that a guarantee is lost.
+
+A single projected return is not an adequate comparison. The transfer should be tested against the scenarios in which it could fail.
+
+## The decision process
+
+Do not sign an irrevocable transfer during a sales call. Take time, verify the firm, obtain independent advice where required, and preserve all documents. The person who bears the outcome should understand the surrendered benefits, the replacement risks, the conflicts, the costs, and the legal protections.
+
+## Common mistakes
+
+The most common mistakes are comparing fees rather than benefits, relying on a single projected return, not verifying authorisation, not asking who pays the adviser, signing under pressure, and failing to test adverse scenarios. Each is avoidable with a written suitability analysis.
+
+## The decision rule
+
+Proceed only when the surrendered benefits, the replacement risks, the conflicts, the costs, and the legal protections are understood by the person who bears the outcome. If the analysis cannot explain what happens in an adverse scenario, it is not complete enough for an irreversible transfer.`,
   },
   {
-    slug: 'charitable-giving-due-diligence',
-    title: 'Before You Donate: A Simple Due-Diligence Check for Charities',
+    slug: 'financial-fraud-payment-verification',
+    title: 'Payment Fraud Controls: A Pause-and-Verify Protocol for Changed Bank Details',
     category: 'finance',
-    summary: 'How to verify a charity, understand restricted appeals, avoid payment scams, and keep records without judging impact by one ratio alone.',
-    minutes: 7,
+    summary: 'How households and small businesses can verify urgent payment requests, prevent impersonation, and respond quickly when a transfer may be fraudulent.',
+    minutes: 9,
     updated: '2026-12-15',
-    body: `A donation decision combines generosity with a small amount of verification. A genuine appeal can still be unsuitable for your goal, and a copied logo or urgent message can be a scam. Start from the organisation's official website or the regulator's register rather than a link in an unexpected email.
+    body: `Payment fraud often exploits a real invoice, relationship, or transaction. The message may use a familiar name while changing bank details, asking for secrecy, or creating a deadline. Technology cannot solve a trust problem that the approval process treats as routine.
 
-Check the legal name, registration status, address, purpose, payment method, and contact details. Search for the organisation independently and compare the details with the message you received.
+A good control makes the risky step slower without making ordinary payments impossible.
 
-## Understand what the donation funds
+## Define a verification trigger
 
-A restricted appeal may be used only for a specific disaster, project, or population. An unrestricted gift may give the organisation more flexibility to pay staff, maintain systems, and respond where needs change. Neither is automatically better. Ask how the money will be used and whether the appeal has a closing date.
+Require independent verification whenever bank details change, a payment is urgent or confidential, a supplier uses a new domain, a senior person requests an unusual transfer, or a transaction exceeds a threshold. “Reply to confirm” is not independent verification if the email account may be compromised.
 
-Do not judge effectiveness by one overhead percentage. Read the annual report, programme description, governance information, financial statements, and evidence of outcomes where available. A small organisation may have high fixed costs for good reasons; a large organisation may publish better reporting because it has more resources.
+Call a known number from an existing contract or prior statement. Do not use the number in the change request. Confirm the account name, last digits, amount, purpose, and effective date, then record who confirmed it.
 
-## Protect the transaction
+## Use dual control
 
-Use a payment method that provides a record and avoid wire transfers, gift cards, cryptocurrency requests, or pressure to act immediately. Keep the receipt, confirmation, appeal wording, and any tax documentation. Check the tax treatment in your country; a donation is not automatically deductible.
+For a business, separate the person who creates a beneficiary from the person who approves payment. For a household, use a trusted second check for large transfers or changed settlement instructions. Require evidence for urgent exceptions and review exception payments after the fact.
 
-Set an annual giving amount that does not compromise essential bills or emergency savings. A planned monthly gift can be easier to evaluate than repeated emotional decisions. Good due diligence does not reduce compassion—it helps direct it safely.
+Protect email, banking, and password-manager accounts with multi-factor authentication. Treat a one-time code, remote-access request, or request to install software as a separate fraud signal.
 
-## Compare the appeal with the organisation
+## Work an incident timeline
 
-Save the exact campaign wording and compare its promised use with the charity's annual report or published programme. Ask whether the appeal is run by the charity itself, a fundraising platform, or an unaffiliated group. A legitimate organisation can still have a campaign whose restriction, deadline, or administration differs from what the message implies.
+If a payment may be fraudulent, contact the bank immediately through its official channel, ask whether a recall or hold is possible, preserve messages and headers, notify the genuine supplier, and report through the relevant local route. Do not delete the evidence or continue communicating only with the suspicious account.
 
-Set a giving limit before responding to urgency. If a disaster appeal is time-sensitive, verify through an independent channel and pay through the organisation's official process. Do not disclose more personal information than the receipt or tax record requires.`,
+Record time, amount, recipient, case number, staff involved, and every instruction received. Speed matters, but so does preventing a second payment.
+
+## Review the control
+
+Test the protocol with a harmless exercise. Check whether staff can find the trusted number, whether approvals are logged, and whether a payment can bypass dual control at night or during absence. A control that exists only in a policy manual is not a functioning control.
+
+## How payment fraud works
+
+Payment fraud often exploits a real invoice, relationship, or transaction. The message may use a familiar name while changing bank details, asking for secrecy, or creating a deadline. The fraudster does not need to break into the bank; they need to persuade the person who approves the payment.
+
+Technology cannot solve a trust problem that the approval process treats as routine. The control must be in the process.
+
+## The verification trigger
+
+Require independent verification whenever bank details change, a payment is urgent or confidential, a supplier uses a new domain, a senior person requests an unusual transfer, or a transaction exceeds a threshold. "Reply to confirm" is not independent verification if the email account may be compromised.
+
+Call a known number from an existing contract or prior statement. Do not use the number in the change request. Confirm the account name, the last digits, the amount, the purpose, and the effective date, then record who confirmed it.
+
+## Dual control
+
+For a business, separate the person who creates a beneficiary from the person who approves payment. For a household, use a trusted second check for large transfers or changed settlement instructions. Require evidence for urgent exceptions and review exception payments after the fact.
+
+Protect email, banking, and password-manager accounts with multi-factor authentication. Treat a one-time code, a remote-access request, or a request to install software as a separate fraud signal.
+
+## The incident timeline
+
+If a payment may be fraudulent, contact the bank immediately through its official channel, ask whether a recall or hold is possible, preserve messages and headers, notify the genuine supplier, and report through the relevant local route. Do not delete the evidence or continue communicating only with the suspicious account.
+
+Record the time, the amount, the recipient, the case number, the staff involved, and every instruction received. Speed matters, but so does preventing a second payment.
+
+## Testing the control
+
+Test the protocol with a harmless exercise. Check whether staff can find the trusted number, whether approvals are logged, and whether a payment can bypass dual control at night or during absence. A control that exists only in a policy manual is not a functioning control.
+
+## Common mistakes
+
+The most common mistakes are replying to the suspicious message to confirm, using the number in the change request, treating urgency as a reason to skip verification, deleting the evidence, and making a second payment. Each is avoidable with a pause-and-verify protocol.
+
+## The decision rule
+
+Make the risky step slower without making ordinary payments impossible. Verify independently, use dual control, and respond quickly when a transfer may be fraudulent.`,
   },
   {
-    slug: 'household-financial-file-system',
-    title: 'Create a Household Financial File System You Can Use Under Pressure',
-    category: 'finance',
-    summary: 'A practical folder structure for policies, accounts, debts, tax records, and emergency contacts without creating a risky pile of sensitive documents.',
-    minutes: 8,
+    slug: 'insurance-vs-reserve-risk-budget',
+    title: 'Insurance or Reserve? Build a Risk Budget Before You Choose',
+    category: 'insurance',
+    summary: 'A comparative framework for premium, retained loss, liquidity, exclusions, correlation, and catastrophic downside across a household or business risk plan.',
+    minutes: 10,
     updated: '2026-12-15',
-    body: `A financial file system is useful when a bill is disputed, a policy claim is opened, a family member needs help, or an account must be found quickly. It does not need to be elaborate. It needs clear names, current versions, secure access, and a second person who knows the system exists.
+    body: `Every risk budget has three possible responses: prevent the event, retain the loss, or transfer it through a contract. Most real plans use all three. The difficult part is knowing when a premium is buying valuable catastrophe capacity and when it is merely paying for a manageable expense.
 
-Create broad folders for identity and legal documents, income and tax, banking and debt, insurance, property and vehicles, health and dependants, and long-term accounts. Within each, separate current documents from archived records.
+A risk budget converts abstract risk tolerance into a limit on loss, cash use, recovery time, and uncertainty.
 
-## Name files for retrieval
+## Define the exposure
 
-Use a consistent name such as provider, document type, account ending, and date. Keep the policy schedule with endorsements and the full wording, not only the renewal email. Save claim numbers, payment confirmations, contact details, and deadlines in a simple index.
+For each risk, estimate frequency, severity, maximum plausible loss, correlation with other risks, legal duty, and recovery time. Separate a frequent small loss from a rare event that could threaten housing, solvency, health, or the ability to operate. Do not treat an average annual loss as the full risk.
 
-Do not store passwords in an unprotected spreadsheet. Use a reputable password manager, multi-factor authentication, and a recovery plan. Limit shared access to what the other person actually needs. Sensitive identity documents should be encrypted or stored in a service designed for them.
+Record available cash, borrowing capacity, assets that could be sold, and obligations that cannot be delayed. An asset may exist on the balance sheet but be unusable during a crisis.
 
-## Create an emergency page
+## Compare the contract with the reserve
 
-A one-page summary can list household members, key providers, policy numbers, recurring bills, emergency contacts, where originals are held, and what to do if a phone is lost. Avoid putting full account numbers or passwords on a page that could be copied.
+For the insurance option, record premium, deductible, limit, exclusions, waiting period, conditions, sub-limits, claims process, and insurer strength. For the reserve option, record target balance, access time, investment risk, tax, replenishment rule, and the consequence of a second loss.
 
-Review the file after a move, job change, new policy, death, separation, or account closure. Delete duplicate scans and mark old documents clearly. The best system is one that another trusted person can navigate without guessing which version is current.
+Then compare an ordinary loss, a severe loss, and a correlated event. Insurance may be expensive in the ordinary case but valuable in the tail. A reserve may be efficient for predictable losses but dangerous for a catastrophe.
 
-## Run a retrieval drill
+## Work a layered example
 
-Choose a realistic question such as “What insurer should be called after water damage?” or “Where is the current loan statement?” Ask the trusted person to find the answer using only the index. Note every missing label, expired contact, duplicate file, or permission problem, then fix those gaps.
+A business could retain routine equipment repairs, insure a major property loss with a deductible, maintain a business-interruption reserve, and use a separate liability layer. If a storm causes property damage, supplier failure, and lost sales together, each layer may respond differently. The risk budget should show the remaining gap rather than assume one policy pays everything.
 
-Keep a change log for deleted accounts, replaced policies, closed debts, and updated beneficiaries. Secure deletion matters too: remove duplicate identity documents from downloads, email attachments, and shared devices rather than leaving old copies scattered across the household.`,
+Ask what happens after the first claim: does the limit replenish, does the reserve refill, and can the next premium still be paid? A plan that protects one event but cannot survive the next is incomplete.
+
+## Set review triggers
+
+Revisit the risk budget after a new asset, debt, dependent, contract, location, claim, income change, or policy renewal. Keep a written reason for retaining or transferring each material risk. The aim is not perfect prediction; it is a deliberate distribution of uncertainty that the household or business can actually finance.
+
+## Three responses to risk
+
+Every risk budget has three possible responses: prevent the event, retain the loss, or transfer it through a contract. Most real plans use all three. The difficult part is knowing when a premium is buying valuable catastrophe capacity and when it is merely paying for a manageable expense.
+
+A risk budget converts abstract risk tolerance into a limit on loss, cash use, recovery time, and uncertainty.
+
+## Defining the exposure
+
+For each risk, estimate the frequency, the severity, the maximum plausible loss, the correlation with other risks, the legal duty, and the recovery time. Separate a frequent small loss from a rare event that could threaten housing, solvency, health, or the ability to operate. Do not treat an average annual loss as the full risk.
+
+Record the available cash, the borrowing capacity, the assets that could be sold, and the obligations that cannot be delayed. An asset may exist on the balance sheet but be unusable during a crisis.
+
+## Comparing the contract with the reserve
+
+For the insurance option, record the premium, the deductible, the limit, the exclusions, the waiting period, the conditions, the sub-limits, the claims process, and the insurer strength. For the reserve option, record the target balance, the access time, the investment risk, the tax, the replenishment rule, and the consequence of a second loss.
+
+Then compare an ordinary loss, a severe loss, and a correlated event. Insurance may be expensive in the ordinary case but valuable in the tail. A reserve may be efficient for predictable losses but dangerous for a catastrophe.
+
+## The layered example
+
+A business could retain routine equipment repairs, insure a major property loss with a deductible, maintain a business-interruption reserve, and use a separate liability layer. If a storm causes property damage, supplier failure, and lost sales together, each layer may respond differently. The risk budget should show the remaining gap rather than assume that one policy pays everything.
+
+Ask what happens after the first claim: does the limit replenish, does the reserve refill, and can the next premium still be paid? A plan that protects one event but cannot survive the next is incomplete.
+
+## Review triggers
+
+Revisit the risk budget after a new asset, debt, dependent, contract, location, claim, income change, or policy renewal. Keep a written reason for retaining or transferring each material risk. The aim is not perfect prediction; it is a deliberate distribution of uncertainty that the household or business can actually finance.
+
+## Common mistakes
+
+The most common mistakes are treating the average loss as the full risk, ignoring correlation, comparing premiums without considering the tail, failing to fund the reserve, and never reviewing the decision. Each is avoidable with a risk budget.
+
+## The decision rule
+
+Prevent what can be prevented, retain what is frequent and fundable, and transfer what is rare and severe. Build the risk budget before choosing, and review it whenever the balance sheet changes.`,
   },
 ];
