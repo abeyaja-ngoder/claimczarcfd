@@ -7,6 +7,7 @@ import part4 from './content/articles-04.js';
 import part5 from './content/articles-05.js';
 import part6 from './content/articles-06.js';
 
+const SITE_URL = 'https://claimczar.cfd';
 const ARTICLES = [...part1, ...part2, ...part3, ...part4, ...part5, ...part6];
 const FEATURED_ARTICLE = ARTICLES.find((article) => article.featured) ?? ARTICLES[0];
 const CATEGORY_KEYS = { insurance: 'cat_insurance', finance: 'cat_finance' };
@@ -19,36 +20,36 @@ const TOPIC_KEYS = {
   retirement: 'category_retirement',
 };
 const ARTICLE_TOPICS = {
-  'policy-renewal-premium-increase': ['insurance'],
-  'home-insurance-inventory-after-loss': ['insurance'],
-  'additional-living-expense-coverage': ['insurance'],
-  'named-perils-vs-open-perils': ['insurance'],
-  'replacement-cost-estimate-home': ['insurance'],
-  'insurance-exclusion-reading-method': ['insurance'],
-  'small-business-business-interruption-waiting-period': ['insurance'],
-  'certificate-of-insurance-holder-vs-additional-insured': ['insurance'],
-  'auto-total-loss-gap-coverage': ['insurance'],
-  'deductible-per-occurrence-vs-aggregate': ['insurance'],
-  'travel-medical-assistance-not-insurance': ['insurance'],
-  'pet-insurance-reimbursement-models': ['insurance'],
-  'umbrella-insurance-underlying-limits': ['insurance'],
-  'renters-insurance-landlord-policy': ['insurance'],
-  'claim-denial-appeal-evidence': ['insurance'],
-  'zero-based-budget-vs-pay-yourself-first': ['budgeting'],
-  'emergency-fund-size-by-risk': ['saving', 'budgeting'],
-  'sinking-funds-irregular-expenses': ['saving', 'budgeting'],
-  'paycheck-withholding-checkup': ['budgeting', 'saving'],
-  'debt-avalanche-vs-snowball': ['credit', 'budgeting'],
-  'refinance-break-even-costs': ['credit', 'budgeting'],
-  'credit-freeze-vs-fraud-alert': ['credit'],
-  'overdraft-opt-in-explained': ['credit', 'budgeting'],
-  'subscription-audit-method': ['budgeting', 'saving'],
-  'emergency-fund-location': ['saving'],
-  'bond-duration-rate-risk': ['investing'],
-  'index-fund-tracking-difference': ['investing'],
-  'retirement-beneficiary-checkup': ['retirement', 'saving'],
-  'charitable-giving-due-diligence': ['saving'],
-  'household-financial-file-system': ['budgeting', 'saving'],
+  'claims-made-retroactive-date-tail': ['insurance'],
+  'subrogation-waiver-risk-transfer': ['insurance'],
+  'parametric-insurance-basis-risk': ['insurance', 'investing'],
+  'cyber-insurance-control-stack': ['insurance'],
+  'builder-risk-course-of-construction': ['insurance'],
+  'professional-indemnity-consent-to-settle': ['insurance'],
+  'product-recall-contamination-cover': ['insurance'],
+  'captive-insurance-risk-financing': ['insurance', 'investing'],
+  'disability-own-occupation-definition': ['insurance'],
+  'insurance-self-insurance-decision': ['insurance', 'saving'],
+  'contingent-business-interruption-supplier-chain': ['insurance'],
+  'life-insurance-conversion-rights': ['insurance', 'retirement'],
+  'insurance-premium-finance-cost': ['insurance', 'credit'],
+  'reinsurance-retention-explained': ['insurance'],
+  'flood-risk-mapping-insurance-gap': ['insurance'],
+  'liquidity-ladder-duration-matching': ['investing', 'saving'],
+  'inflation-linked-vs-nominal-bonds': ['investing', 'retirement'],
+  'portfolio-concentration-position-sizing': ['investing'],
+  'tax-lot-capital-gains-ledger': ['investing', 'saving'],
+  'total-cost-investing-fee-drag': ['investing'],
+  'behavioral-finance-precommitment': ['budgeting', 'investing'],
+  'variable-income-quarterly-reserve': ['budgeting', 'saving'],
+  'net-worth-vs-financial-resilience': ['saving', 'retirement'],
+  'personal-debt-service-coverage': ['credit', 'budgeting'],
+  'currency-risk-global-investor': ['investing'],
+  'thin-credit-file-lender-screening': ['credit'],
+  'estate-liquidity-tax-debt-timing': ['retirement', 'saving'],
+  'pension-transfer-red-flags': ['retirement', 'investing'],
+  'financial-fraud-payment-verification': ['credit', 'budgeting'],
+  'insurance-vs-reserve-risk-budget': ['insurance', 'saving'],
 };
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const ADSENSE_CLIENT_PATTERN = /^ca-pub-\d+$/;
@@ -106,9 +107,9 @@ function setArticleSchema(article, url, editorial) {
     dateModified: editorial.reviewed,
     datePublished: editorial.published,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
-    author: { '@type': 'Organization', name: editorial.author, url: 'https://www.insurancase.com/page.html?page=editorial' },
-    reviewer: { '@type': 'Organization', name: editorial.reviewer, url: 'https://www.insurancase.com/page.html?page=editorial' },
-    publisher: { '@type': 'Organization', name: 'InsuranceCase', url: 'https://www.insurancase.com/' },
+    author: { '@type': 'Organization', name: editorial.author, url: `${SITE_URL}/page.html?page=editorial` },
+    reviewer: { '@type': 'Organization', name: editorial.reviewer, url: `${SITE_URL}/page.html?page=editorial` },
+    publisher: { '@type': 'Organization', name: 'ClaimCzar', url: `${SITE_URL}/` },
   });
 }
 function setBreadcrumbSchema(article, url, categoryLabel) {
@@ -118,8 +119,8 @@ function setBreadcrumbSchema(article, url, categoryLabel) {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.insurancase.com/' },
-      { '@type': 'ListItem', position: 2, name: 'Guides', item: 'https://www.insurancase.com/index.html#articles' },
+      { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+      { '@type': 'ListItem', position: 2, name: 'Guides', item: `${SITE_URL}/index.html#articles` },
       { '@type': 'ListItem', position: 3, name: categoryLabel, item: url },
       { '@type': 'ListItem', position: 4, name: article.title, item: url },
     ],
@@ -131,9 +132,9 @@ function setCollectionSchema() {
   script.textContent = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'InsuranceCase guides',
-    description: 'Plain-English educational guides on insurance and personal finance.',
-    url: 'https://www.insurancase.com/',
+    name: 'ClaimCzar guides',
+    description: 'In-depth educational guides on insurance claims, coverage decisions, personal finance, investing, and financial resilience.',
+    url: `${SITE_URL}/`,
     mainEntity: {
       '@type': 'ItemList',
       numberOfItems: ARTICLES.length,
@@ -141,7 +142,7 @@ function setCollectionSchema() {
         '@type': 'ListItem',
         position: index + 1,
         name: article.title,
-        url: `https://www.insurancase.com/${articleUrl(article.slug)}`,
+        url: `${SITE_URL}/${articleUrl(article.slug)}`,
       })),
     },
   });
@@ -262,7 +263,7 @@ function setFilter(filter) {
 }
 
 function initHome() {
-  setCanonical('https://www.insurancase.com/');
+  setCanonical(`${SITE_URL}/`);
   setCollectionSchema();
   renderFeatured();
   document.querySelectorAll('.chip').forEach((chip) => chip.addEventListener('click', () => setFilter(chip.dataset.filter)));
@@ -304,7 +305,7 @@ function initArticle() {
   const article = ARTICLES[index];
   const editorial = getEditorial(article.slug, article.category);
   const categoryLabel = t(CATEGORY_KEYS[article.category] ?? CATEGORY_KEYS.finance);
-  const canonical = `https://www.insurancase.com/${articleUrl(article.slug)}`;
+  const canonical = `${SITE_URL}/${articleUrl(article.slug)}`;
   document.title = `${article.title} | ${t('brand')}`;
   setRobots('index, follow'); setCanonical(canonical); setMetaDescription(article.summary); setMeta('og:title', article.title); setMeta('og:description', article.summary); setMeta('og:url', canonical); setMeta('og:type', 'article'); setArticleSchema(article, canonical, editorial); setBreadcrumbSchema(article, canonical, categoryLabel);
   setText('crumb-category', categoryLabel); setText('article-category', categoryLabel); setText('article-title', article.title); setText('article-read-time', t('read_time', { minutes: article.minutes })); setText('article-updated', t('article_updated', { date: formatDate(editorial.reviewed) })); setText('article-author', t('article_byline_dynamic', { author: editorial.author })); setText('article-summary', article.summary); renderBody(byId('article-body'), article.body); renderArticleExtras(editorial); renderPager(index); renderRelated(article);
@@ -327,7 +328,7 @@ function renderRelated(article) {
 
 function initStaticPage() {
   const requested = new URLSearchParams(window.location.search).get('page'); const key = requested && Object.hasOwn(STATIC_PAGES, requested) ? requested : 'about'; const config = STATIC_PAGES[key]; const title = t(config.title);
-  const canonical = `https://www.insurancase.com/page.html?page=${encodeURIComponent(key)}`;
+  const canonical = `${SITE_URL}/page.html?page=${encodeURIComponent(key)}`;
   document.title = `${title} | ${t('brand')}`; setRobots('index, follow'); setCanonical(canonical); setMetaDescription(t(config.intro)); setMeta('og:title', title); setMeta('og:description', t(config.intro)); setMeta('og:url', canonical); setText('page-title', title); setText('page-intro', t(config.intro)); setHidden('page-fallback', true);
   const sections = byId('page-sections');
   if (sections) sections.replaceChildren(...config.sections.flatMap((prefix) => { const heading = document.createElement('h2'); heading.textContent = t(`${prefix}_heading`); const body = document.createElement('p'); body.textContent = t(`${prefix}_body`); return [heading, body]; }));
