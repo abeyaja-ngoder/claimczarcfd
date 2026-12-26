@@ -4,7 +4,7 @@ export default [
     title: 'Professional Indemnity Cover: Consent to Settle and Defence Conflicts',
     category: 'insurance',
     summary: 'Why defence control, consent-to-settle clauses, allocation, and reservations of rights can matter as much as the liability limit.',
-    minutes: 11,
+    minutes: 9,
     updated: '2026-12-15',
     body: `Professional indemnity insurance sits at the intersection of contract, negligence allegations, defence strategy, and reputation. A policy may pay defence costs and damages, but the insured and insurer can disagree about whether a settlement is justified, whether part of a claim is excluded, or who controls the lawyer. The limit is only one part of the risk.
 
@@ -117,7 +117,7 @@ A professional indemnity policy is a system of notice, defence, settlement, and 
     title: 'Product Recall and Contamination Risk: Separate the Losses Before Buying Cover',
     category: 'insurance',
     summary: 'A structured way to distinguish contaminated stock, recall expenses, third-party injury, lost margin, crisis response, and supplier responsibility.',
-    minutes: 10,
+    minutes: 7,
     updated: '2026-12-15',
     body: `A product problem can create several losses at once: stock may be unusable, customers may be injured, a regulator may require withdrawal, distributors may demand replacement, and sales may fall while trust is repaired. Product liability, product recall, contamination, business interruption, and crisis-management covers may address different parts of that chain.
 
@@ -218,7 +218,7 @@ A product risk programme is strongest when the operational controls, the contrac
     title: 'Captive Insurance: When Risk Financing Becomes Its Own Business',
     category: 'insurance',
     summary: 'The strategic trade-offs behind a captive insurer, including volatility, capital, governance, reinsurance, claims independence, and exit risk.',
-    minutes: 12,
+    minutes: 8,
     updated: '2026-12-15',
     body: `A captive is an insurance company established to finance risks of its owners or a defined group. It can make sense when commercial insurance is expensive, coverage is unavailable, data is strong, and the owner can bear the governance and capital burden. It is not simply a premium-saving vehicle or a way to make an uninsured loss disappear.
 
@@ -333,7 +333,7 @@ A captive is a regulated risk-financing programme. It is sound when the risk nee
     title: 'Disability Insurance Definitions: Own Occupation, Any Occupation, and Residual Income',
     category: 'insurance',
     summary: 'How occupation definitions, partial disability, elimination periods, benefit offsets, and medical evidence change the protection a policy provides.',
-    minutes: 10,
+    minutes: 8,
     updated: '2026-12-15',
     body: `Disability insurance is often summarised as income protection, but the contract’s definition of disability determines the practical result. “Own occupation” may focus on the material duties of the person’s specific work. “Any occupation” may require inability to perform another occupation suited by education, training, or experience. A residual or partial benefit may respond when income falls without a complete inability to work.
 
@@ -448,7 +448,7 @@ Disability insurance is protection against the loss of the ability to earn. The 
     title: 'Insurance or Self-Insurance? A Framework for Choosing What to Retain',
     category: 'insurance',
     summary: 'How to decide which losses can be retained, transferred, or layered without confusing a premium saving with the ability to absorb a catastrophe.',
-    minutes: 10,
+    minutes: 7,
     updated: '2026-12-15',
     body: `Self-insurance is not the absence of risk; it is a deliberate decision to retain it. A household or business may retain frequent small losses while transferring a rare loss that could threaten solvency. The decision should account for probability, severity, correlation, liquidity, recovery time, legal obligations, and the cost of changing the choice later.
 

@@ -4,7 +4,7 @@ export default [
     title: 'Behavioral Finance and Precommitment: Designing Rules for Bad Decisions',
     category: 'finance',
     summary: 'How to build cooling-off periods, default actions, and decision records that reduce predictable errors under stress or excitement.',
-    minutes: 9,
+    minutes: 7,
     updated: '2026-12-15',
     body: `Many financial mistakes are not caused by missing information. They occur when urgency, fear, overconfidence, social proof, loss aversion, or fatigue changes how information is used. A precommitment rule is a decision made in advance for the moment when judgement is most likely to deteriorate.
 
@@ -111,7 +111,7 @@ Design rules for the moments when judgement deteriorates. Identify the failure m
     title: 'Variable Income: Build a Quarterly Reserve Instead of Budgeting on Hope',
     category: 'finance',
     summary: 'A cash system for freelancers, contractors, commission earners, and businesses whose receipts arrive unevenly or after the work is done.',
-    minutes: 10,
+    minutes: 6,
     updated: '2026-12-15',
     body: `Variable income creates two separate planning problems: the amount may change, and the payment may arrive later than the work. A monthly budget built on the best recent receipt can make a good quarter look permanent and a slow quarter look like a personal failure. A quarterly reserve makes the timing and uncertainty explicit.
 
@@ -210,8 +210,8 @@ Set a conservative floor, separate the accounts, allocate receipts through a wat
     title: 'Net Worth Is Not Financial Resilience: Test the Balance Sheet Under Stress',
     category: 'finance',
     summary: 'Why a positive net worth can coexist with fragile cash flow, illiquid assets, concentrated risk, or debt that matures at the wrong time.',
-    minutes: 10,
-    updated: '2026-12-15',
+    minutes: 5,
+    updated: '2026-12-27',
     body: `Net worth is assets minus liabilities at a point in time. Financial resilience asks whether a person or household can meet obligations, absorb a shock, and recover without forced choices. A household can have substantial property or retirement wealth and still be vulnerable to a short income interruption or a large uninsured loss.
 
 The distinction matters because balance-sheet wealth may be illiquid, volatile, concentrated, encumbered, or unavailable for the obligation that arrives first.
@@ -286,15 +286,26 @@ The most common mistakes are treating net worth as resilience, counting an illiq
 
 ## The decision rule
 
-Test the balance sheet under stress. Show the cash available in the first week, the first month, and the first quarter. Identify the first action and its cost. Address the bottleneck. Net worth is not financial resilience.`,
+Test the balance sheet under stress. Show the cash available in the first week, the first month, and the first quarter. Identify the first action and its cost. Address the bottleneck. Net worth is not financial resilience.
+
+## Turning the example into two numbers
+
+For the household above, net worth is 600,000 - 350,000 + 80,000 + 4,000 = 334,000. If essential spending is an assumed 4,000 a month, accessible cash covers only one month.
+
+| Change | Net worth | Months of essentials covered |
+| Today | 334,000 | 1 |
+| Save 12,000 more in cash | 346,000 | 4 |
+| Home value rises 30,000 | 364,000 | 1 |
+
+A rise in property value improves the first number most and the second not at all. Track both.`,
   },
   {
     slug: 'personal-debt-service-coverage',
     title: 'Personal Debt-Service Coverage: A More Honest Affordability Test',
     category: 'finance',
     summary: 'How to assess debt against stable income, essential costs, variable payments, rate shocks, and the household’s ability to recover.',
-    minutes: 10,
-    updated: '2026-12-15',
+    minutes: 6,
+    updated: '2026-12-27',
     body: `A lender’s affordability ratio is useful but not identical to a household’s safe borrowing capacity. A personal debt-service coverage test asks whether reliable income can cover essential living costs and debt obligations under a less favourable scenario. It includes the costs a headline ratio may omit: insurance, maintenance, tax, childcare, transport, and irregular bills.
 
 The purpose is not to reject all borrowing. It is to identify the payment level that leaves room for uncertainty.
@@ -375,15 +386,24 @@ The most common mistakes are using unreliable income, omitting irregular costs, 
 
 ## The decision rule
 
-Borrow only when the payment survives the conservative scenario, the household retains liquidity, and the exit is understood. A lender's ratio is useful. A household's coverage test is more honest.`,
+Borrow only when the payment survives the conservative scenario, the household retains liquidity, and the exit is understood. A lender's ratio is useful. A household's coverage test is more honest.
+
+## The same household under stress
+
+| Scenario | Income | Essentials | Debt payments | Left over |
+| Base case | 7,000 | 3,900 | 1,900 | 1,200 |
+| Income 15% lower | 5,950 | 3,900 | 1,900 | 150 |
+| Income 15% lower and new payment rises to 1,200 | 5,950 | 3,900 | 2,100 | -50 |
+
+Debt payments are about 27% of income in the base case (1,900 / 7,000). That single ratio looks moderate, yet the combined stress leaves a monthly shortfall before any irregular bill.`,
   },
   {
     slug: 'currency-risk-global-investor',
     title: 'Currency Risk for Global Investors: Separate Asset Return from Exchange Return',
     category: 'finance',
     summary: 'How currency movements, hedging costs, liability currency, time horizon, and basis mismatch can change a global investment result.',
-    minutes: 10,
-    updated: '2026-12-15',
+    minutes: 5,
+    updated: '2026-12-27',
     body: `A global investment has at least two return components: the performance of the underlying asset in its local currency and the movement between that currency and the investor’s home currency. A positive foreign-market return can become a weak home-currency return after exchange movement; the reverse can also occur.
 
 Currency exposure can diversify a portfolio, but it can also mismatch the currency of a future liability.
@@ -460,6 +480,18 @@ The most common mistakes are judging a global investment from a single year, ign
 
 ## The decision rule
 
-Separate the asset return from the exchange return. Define the liability currency, decide on the hedge, decompose the result, and set a policy. Currency risk is manageable when it is named and measured.`,
+Separate the asset return from the exchange return. Define the liability currency, decide on the hedge, decompose the result, and set a policy. Currency risk is manageable when it is named and measured.
+
+## Four combinations of asset and currency moves
+
+The home-currency return is (1 + asset return) x (1 + currency change) - 1. Here a positive currency change means the foreign currency gained against yours.
+
+| Asset return | Currency change | Home-currency return |
+| +8% | -6% | +1.5% |
+| -5% | +10% | +4.5% |
+| +8% | +10% | +18.8% |
+| -10% | -8% | -17.2% |
+
+With an 8% asset gain, a currency fall of about 7.4% wipes out the whole return. Calculating that break-even figure before buying shows how much of the outcome rests on the exchange rate.`,
   },
 ];

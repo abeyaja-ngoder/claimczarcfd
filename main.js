@@ -151,7 +151,7 @@ function formatDate(iso) {
   const date = new Date(`${iso}T00:00:00`);
   return Number.isNaN(date.getTime()) ? iso : date.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' });
 }
-function articleUrl(slug) { return `article.html?slug=${encodeURIComponent(slug)}`; }
+function articleUrl(slug) { return `articles/${encodeURIComponent(slug)}.html`; }
 function articleTopics(article) { return ARTICLE_TOPICS[article.slug] ?? [article.category]; }
 
 // Prevent accidental rapid double-activation of this app's own controls.
@@ -308,7 +308,7 @@ function initArticle() {
   const canonical = `${SITE_URL}/${articleUrl(article.slug)}`;
   document.title = `${article.title} | ${t('brand')}`;
   setRobots('index, follow'); setCanonical(canonical); setMetaDescription(article.summary); setMeta('og:title', article.title); setMeta('og:description', article.summary); setMeta('og:url', canonical); setMeta('og:type', 'article'); setArticleSchema(article, canonical, editorial); setBreadcrumbSchema(article, canonical, categoryLabel);
-  setText('crumb-category', categoryLabel); setText('article-category', categoryLabel); setText('article-title', article.title); setText('article-read-time', t('read_time', { minutes: article.minutes })); setText('article-updated', t('article_updated', { date: formatDate(editorial.reviewed) })); setText('article-author', t('article_byline_dynamic', { author: editorial.author })); setText('article-summary', article.summary); renderBody(byId('article-body'), article.body); renderArticleExtras(editorial); renderPager(index); renderRelated(article);
+  setText('crumb-category', categoryLabel); setText('article-category', categoryLabel); setText('article-title', article.title); setText('article-read-time', t('read_time', { minutes: article.minutes })); setText('article-updated', t('article_updated', { date: formatDate(editorial.reviewed) })); setText('article-author', editorial.author); setText('article-summary', article.summary); renderBody(byId('article-body'), article.body); renderArticleExtras(editorial); renderPager(index); renderRelated(article);
   return true;
 }
 

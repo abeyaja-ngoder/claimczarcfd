@@ -4,7 +4,7 @@ export default [
     title: 'Liquidity Ladders and Duration Matching: Put Future Cash Needs First',
     category: 'finance',
     summary: 'A framework for matching bills, reserves, and long-term investments to the time and certainty of the cash each one must provide.',
-    minutes: 11,
+    minutes: 7,
     featured: true,
     updated: '2026-12-15',
     body: `A portfolio can be profitable in the long run and still fail if it must fund a near-term liability after an unfavourable price move. Liquidity-ladder planning starts with the date and reliability of future cash needs, then chooses assets whose access, volatility, credit exposure, and duration fit those needs.
@@ -106,7 +106,7 @@ Put future cash needs first. List them, date them, and fund the near-term layer 
     title: 'Inflation-Linked vs Nominal Bonds: Matching Money to Real Spending',
     category: 'finance',
     summary: 'How nominal yield, real yield, indexation, inflation expectations, duration, tax, and deflation risk change a bond comparison.',
-    minutes: 10,
+    minutes: 6,
     updated: '2026-12-15',
     body: `A nominal bond promises cash amounts stated in currency terms. An inflation-linked bond adjusts some part of its principal or interest according to a reference inflation index. The distinction is not simply “which pays more.” It is about whether the asset’s cash flows match the purchasing-power risk of the liability.
 
@@ -203,8 +203,8 @@ Use inflation-linked exposure when it materially aligns with the spending risk, 
     title: 'Portfolio Concentration and Position Sizing: Risk Is More Than the Number of Holdings',
     category: 'finance',
     summary: 'How look-through exposure, correlation, liquidity, downside tolerance, and rebalancing rules shape the size of a single investment.',
-    minutes: 10,
-    updated: '2026-12-15',
+    minutes: 6,
+    updated: '2026-12-27',
     body: `Owning many funds does not guarantee diversification. Several funds may hold the same company, sector, country, factor, currency, or economic driver. Concentration is an exposure problem, not a simple count of line items.
 
 Position sizing is the discipline of deciding how much loss, volatility, illiquidity, or recovery time a portfolio can tolerate before the position damages its purpose.
@@ -283,15 +283,26 @@ The most common mistakes are counting holdings instead of exposures, ignoring hu
 
 ## The decision rule
 
-Diversification is about exposure, not about labels. Look through the funds, include human capital, test the correlation in a crisis, size the position from the loss tolerance, and write down the rule. Risk is more than the number of holdings.`,
+Diversification is about exposure, not about labels. Look through the funds, include human capital, test the correlation in a crisis, size the position from the loss tolerance, and write down the rule. Risk is more than the number of holdings.
+
+## Look-through weight and loss impact
+
+Hypothetical: 20% of a portfolio is employer shares held directly, and 60% is a fund that itself holds 6% in the same company. The true exposure is 20% + (60% x 6%) = 23.6%.
+
+| Weight in one company | Portfolio loss if it halves |
+| 5% | 2.5% |
+| 10% | 5.0% |
+| 23.6% | 11.8% |
+
+This counts only the share price. If the same company pays your salary, a bad year could hit income and savings together.`,
   },
   {
     slug: 'tax-lot-capital-gains-ledger',
     title: 'Tax Lots and Capital Gains: Build the Ledger Before You Sell',
     category: 'finance',
     summary: 'Why acquisition dates, cost basis, currency, fees, corporate actions, and local matching rules can change the result of an investment sale.',
-    minutes: 10,
-    updated: '2026-12-15',
+    minutes: 6,
+    updated: '2026-12-27',
     body: `A sale decision can look simple on a portfolio screen while the tax result depends on which units were sold. Tax lots may have different acquisition dates, prices, currencies, fees, reinvested distributions, corporate actions, and inherited or transferred basis. The applicable matching and holding-period rules vary sharply by jurisdiction.
 
 A clean ledger is not administrative trivia. It is evidence for a tax calculation and a way to avoid selling the wrong economic exposure.
@@ -372,14 +383,25 @@ The most common mistakes are assuming that the broker's basis is complete, ignor
 
 ## The decision rule
 
-Build the ledger before the sale. Record every lot, identify the matching rule, model the cash tax, and then decide. A sale decision that looks simple on a screen can be complex in the tax calculation, and the ledger is what makes it manageable.`,
+Build the ledger before the sale. Record every lot, identify the matching rule, model the cash tax, and then decide. A sale decision that looks simple on a screen can be complex in the tax calculation, and the ledger is what makes it manageable.
+
+## How the matching method changes the gain
+
+Hypothetical: you bought 100 units at 20, then 100 at 35, then 100 at 50, and sell 150 units at 45 for 6,750.
+
+| Method | Cost of units sold | Gain |
+| First in, first out | 3,750 | 3,000 |
+| Average cost | 5,250 | 1,500 |
+| Last in, first out | 6,750 | 0 |
+
+You usually cannot pick freely: each country sets which methods are allowed and when a choice must be recorded. A lower gain now also leaves cheaper units behind, which can raise the gain on a later sale.`,
   },
   {
     slug: 'total-cost-investing-fee-drag',
     title: 'Total Cost of Investing: The Fee You See Is Not the Whole Cost',
     category: 'finance',
     summary: 'How fund charges, spreads, platform fees, advice, tax, currency conversion, and tracking quality combine into an investment’s real cost.',
-    minutes: 9,
+    minutes: 6,
     updated: '2026-12-15',
     body: `An expense ratio is one input, not a complete cost comparison. The total cost of owning an investment can include fund charges, platform fees, advice, bid-ask spread, market impact, tax leakage, currency conversion, account administration, and the cost of implementing or rebalancing the strategy.
 

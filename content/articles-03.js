@@ -4,7 +4,7 @@ export default [
     title: 'Contingent Business Interruption: Insuring the Supply-Chain Dependency',
     category: 'insurance',
     summary: 'How a supplier, customer, utility, or logistics failure can interrupt revenue even when the insured’s own premises are undamaged.',
-    minutes: 11,
+    minutes: 7,
     updated: '2026-12-15',
     body: `A business can lose revenue even when its own building is intact. A key supplier may suffer physical damage, a utility may fail, a customer may be unable to receive goods, or a distribution route may close. Contingent business interruption cover can address some of these dependencies, but the trigger is usually narrower than “anything in the supply chain went wrong.”
 
@@ -101,7 +101,7 @@ Contingent business interruption cover is sound when the dependencies are mapped
     title: 'Life Insurance Conversion Rights: The Deadline Hidden in a Group Policy',
     category: 'insurance',
     summary: 'Why leaving an employer or reaching a policy milestone can make conversion rights, evidence of insurability, ownership, and premium trajectory important.',
-    minutes: 10,
+    minutes: 7,
     updated: '2026-12-15',
     body: `Employer life insurance can feel permanent until employment ends, a group contract changes, or a conversion window closes. Some policies allow conversion to an individual product without new medical underwriting; others provide portability, a short continuation period, or no meaningful option. The exact right depends on the policy, employment contract, jurisdiction, and provider rules.
 
@@ -194,7 +194,7 @@ Conversion rights are time-sensitive and valuable because they do not depend on 
     title: 'Premium Finance: The Real Cost of Paying Insurance in Instalments',
     category: 'finance',
     summary: 'How financed premiums can change cancellation rights, refund flows, collateral, cash cost, and the risk of an unintended coverage lapse.',
-    minutes: 9,
+    minutes: 6,
     updated: '2026-12-15',
     body: `Premium finance allows an insured to borrow the premium rather than pay it directly. It can preserve cash for operations or spread a large annual cost, but it creates a second contract with its own interest, fees, security, cancellation rights, and default consequences. The financed premium is not simply a monthly payment plan.
 
@@ -287,7 +287,7 @@ Use premium finance when the cash retained has a specific, measurable purpose an
     title: 'Reinsurance Retentions: How Insurers Layer Severe Risk',
     category: 'insurance',
     summary: 'An accessible look at retention, attachment, limit, aggregation, reinstatement, and why reinsurance can affect claim capacity without changing your policy wording.',
-    minutes: 10,
+    minutes: 7,
     updated: '2026-12-15',
     body: `Reinsurance is insurance purchased by an insurer or risk-bearing entity. It can spread severe or correlated losses, support capacity, and protect a balance sheet, but it usually does not create a direct contract with the policyholder. Your policy still governs the claim, subject to the insurer’s financial strength and local regulatory framework.
 
@@ -386,7 +386,7 @@ Reinsurance is a layering mechanism that supports an insurer's capacity. It does
     title: 'Flood Risk Maps and Insurance Gaps: When a Location Is Not a Coverage Answer',
     category: 'insurance',
     summary: 'How hazard maps, flood definitions, exclusions, deductibles, elevation, and recovery capacity interact when water risk is assessed.',
-    minutes: 10,
+    minutes: 6,
     updated: '2026-12-15',
     body: `A flood map is evidence about hazard, not a promise that a policy will cover a loss. Maps can describe river, coastal, surface-water, drainage, or historical risk at a particular resolution and date. Insurance contracts may define flood differently and may exclude groundwater, storm surge, sewer backup, seepage, or gradual moisture.
 

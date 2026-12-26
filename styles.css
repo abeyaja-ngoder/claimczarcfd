@@ -208,3 +208,5 @@ h1, h2, h3 { font-family: var(--font-head); line-height: 1.2; color: var(--ink);
   .sidebar { display: flex; }
   .pager { grid-template-columns: 1fr; }
 }
+
+.table-wrap{overflow-x:auto;margin:0 0 1.2em}.table-wrap table{width:100%;border-collapse:collapse;font-size:.95em}.table-wrap th,.table-wrap td{border:1px solid rgba(128,128,128,.4);padding:8px 10px;text-align:left;vertical-align:top}

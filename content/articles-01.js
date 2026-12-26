@@ -108,7 +108,7 @@ A claims-made policy is a chain of dates: the act, the knowledge, the claim, the
     title: 'Waivers of Subrogation: When a Contract Changes Who Can Recover a Loss',
     category: 'insurance',
     summary: 'How subrogation, indemnity, additional-insured status, and waiver wording interact when several parties share a project or property risk.',
-    minutes: 10,
+    minutes: 9,
     updated: '2026-12-15',
     body: `Subrogation is the insurer’s potential right to recover from a responsible third party after paying an insured loss. A waiver of subrogation can limit that recovery against a named party. It is not the same as an indemnity clause, an additional-insured endorsement, or a promise that every loss is covered. Each instrument moves a different part of the risk.
 
@@ -224,7 +224,7 @@ A waiver is a deliberate decision to fund a loss through insurance rather than t
     title: 'Parametric Insurance and Basis Risk: When the Index Is Not the Loss',
     category: 'insurance',
     summary: 'How trigger-based insurance can pay quickly while still leaving a mismatch between the measured event and the financial damage suffered.',
-    minutes: 10,
+    minutes: 9,
     updated: '2026-12-15',
     body: `Parametric insurance pays when a defined index reaches a stated threshold, rather than after an adjuster measures the insured’s actual loss in the traditional way. The index might be wind speed, rainfall, earthquake intensity, temperature, or another objectively recorded measure. Its attraction is speed and clarity; its central risk is basis risk—the possibility that the index and the real loss diverge.
 
@@ -344,7 +344,7 @@ The correct way to think about it is as a liquidity instrument with a known mism
     title: 'Cyber Insurance: Read the Control Requirements Before the Incident',
     category: 'insurance',
     summary: 'Why cyber cover is inseparable from access controls, backups, incident response, vendor risk, and the exact statements made during underwriting.',
-    minutes: 11,
+    minutes: 9,
     updated: '2026-12-15',
     body: `Cyber insurance is not a substitute for information security. It is a contingent financing arrangement that may respond to some incident costs if the insured’s systems, representations, policy conditions, and exclusions line up. A control that was stated as active during underwriting may later become a disputed fact if it was absent, inconsistently applied, or limited to only part of the environment.
 
@@ -453,7 +453,7 @@ Cyber insurance is a financing layer on top of a control stack. It is sound when
     title: 'Builder’s Risk and the Course of Construction: Covering a Project in Motion',
     category: 'insurance',
     summary: 'A project-stage framework for separating contract works, existing structures, temporary works, materials, delay exposure, and handover risk.',
-    minutes: 10,
+    minutes: 8,
     updated: '2026-12-15',
     body: `A construction project changes risk every week. Groundworks, stored materials, temporary structures, testing, partial occupancy, subcontractors, and handover can each alter what must be insured and who controls the site. Builder’s risk or course-of-construction insurance may cover physical loss to the works, but it does not automatically cover defective workmanship, delay, professional liability, existing property, or every party named in the contract.
 
