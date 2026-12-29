@@ -8,7 +8,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1570621704853929" crossorigin="anonymous"></script>
 <style>
 :root{
   --bg:#f4f6f8; --surface:#ffffff; --text:#1a2332; --muted:#6b7686;
@@ -402,24 +401,7 @@ footer{background:var(--surface);border-top:1px solid var(--border);margin-top:2
 
 <script>
 (function(){
-  var CLICK_KEY='ic-adclicks', COOKIE_KEY='ic-cookie-ok', MAX_CLICKS=3, WINDOW_MS=24*60*60*1000;
-
-  function getJSON(key){ try{ return JSON.parse(localStorage.getItem(key)); }catch(e){ return null; } }
-
-  document.addEventListener('click', function(e){
-    var ad = e.target.closest && e.target.closest('ins.adsbygoogle, .adsbygoogle, iframe[id^="aswift"], iframe[id^="google_ads"]');
-    if(!ad) return;
-    var now = Date.now();
-    var data = getJSON(CLICK_KEY) || {clicks:[]};
-    data.clicks = (data.clicks||[]).filter(function(ts){ return now-ts < WINDOW_MS; });
-    if(data.clicks.length >= MAX_CLICKS){
-      e.preventDefault(); e.stopPropagation();
-      alert('You have reached the ad click limit for today. Thank you for your support!');
-      return;
-    }
-    data.clicks.push(now);
-    try{ localStorage.setItem(CLICK_KEY, JSON.stringify(data)); }catch(err){}
-  }, true);
+  var COOKIE_KEY='ic-cookie-ok';
 
   var bar=document.getElementById('cookieBar'), ok=document.getElementById('cookieOk');
   try{ if(!localStorage.getItem(COOKIE_KEY)) bar.hidden=false; }catch(e){ bar.hidden=false; }

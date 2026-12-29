@@ -192,9 +192,9 @@
     "storageHeading": "Local storage",
     "storageBody": "Your policies and calculator settings are stored locally in your browser using the platform's storage API. This data never leaves your device. You can clear it at any time by clearing your browser storage. We do not have access to this data.",
     "adsHeading": "Advertising",
-    "adsBody": "This site may display ads through Google AdSense. Google may use cookies and similar technologies to serve ads based on your prior visits to this site or other sites on the internet. You can opt out of personalized ads by visiting Google's Ad Settings.",
+    "adsBody": "We show advertising from third parties, including Adsterra, through ad code and sponsored links. These providers may set cookies or use similar technologies and may collect data such as your IP address, device and browser details under their own privacy policies. Sponsored links open sites that we do not control. You can block or delete cookies in your browser.",
     "cookiesHeading": "Cookies",
-    "cookiesBody": "InsuranceHub does not set cookies. Google AdSense may set cookies on your device to serve ads. You can opt out of personalized ads by visiting Google's Ad Settings.",
+    "cookiesBody": "InsuranceHub does not set cookies. Advertising providers may set cookies on your device. You can block or delete them in your browser.",
     "contactHeading": "Contact",
     "contactBody": "Questions about this policy? Email us at"
   },

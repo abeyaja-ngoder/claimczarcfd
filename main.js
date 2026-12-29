@@ -52,7 +52,6 @@ const ARTICLE_TOPICS = {
   'insurance-vs-reserve-risk-budget': ['insurance', 'saving'],
 };
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-const ADSENSE_CLIENT_PATTERN = /^ca-pub-\d+$/;
 const state = { filter: 'all', query: '' };
 let catalog = {};
 
@@ -155,7 +154,7 @@ function articleUrl(slug) { return `articles/${encodeURIComponent(slug)}.html`; 
 function articleTopics(article) { return ARTICLE_TOPICS[article.slug] ?? [article.category]; }
 
 // Prevent accidental rapid double-activation of this app's own controls.
-// AdSense elements are intentionally excluded; Google owns ad-click handling.
+// Ad slots are excluded from this handler.
 function installClickGuard() {
   document.addEventListener('click', (event) => {
     const control = event.target.closest('button, .btn, .site-nav a, .card h3 a, .card-cta');
@@ -353,58 +352,6 @@ function initContactForm() {
   });
 }
 
-function ensureAdsenseScript() {
-  if (window.adsbygoogle) return Promise.resolve();
-  const existing = document.querySelector('script[data-adsense-loader]');
-  if (existing) {
-    return new Promise((resolve, reject) => {
-      existing.addEventListener('load', resolve, { once: true });
-      existing.addEventListener('error', () => reject(new Error('AdSense script failed to load.')), { once: true });
-    });
-  }
-  return new Promise((resolve, reject) => {
-    const script = document.createElement('script');
-    script.async = true;
-    script.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(SITE.adsenseClient)}`;
-    script.crossOrigin = 'anonymous';
-    script.dataset.adsenseLoader = 'true';
-    script.addEventListener('load', resolve, { once: true });
-    script.addEventListener('error', () => reject(new Error('AdSense script failed to load.')), { once: true });
-    document.head.append(script);
-  });
-}
-
-async function renderAds() {
-  if (document.body.dataset.page === 'static' || (byId('article-missing') && !byId('article-missing').hidden)) return;
-  if (!ADSENSE_CLIENT_PATTERN.test(SITE.adsenseClient)) return;
-  const configured = [];
-  document.querySelectorAll('[data-ad-place]').forEach((box) => {
-    const slotId = SITE.adSlots?.[box.dataset.adPlace];
-    if (!slotId) { box.closest('.ad-slot')?.setAttribute('hidden', ''); return; }
-    configured.push({ box, slotId });
-  });
-  if (!configured.length) return;
-  try {
-    await ensureAdsenseScript();
-  } catch (error) {
-    configured.forEach(({ box }) => box.closest('.ad-slot')?.setAttribute('hidden', ''));
-    console.warn('AdSense could not load this ad slot.', error);
-    return;
-  }
-  configured.forEach(({ box, slotId }) => {
-    if (box.querySelector('.adsbygoogle')) return;
-    const unit = document.createElement('ins');
-    unit.className = 'adsbygoogle';
-    unit.style.display = 'block';
-    unit.dataset.adClient = SITE.adsenseClient;
-    unit.dataset.adSlot = slotId;
-    unit.dataset.adFormat = 'auto';
-    unit.dataset.fullWidthResponsive = 'true';
-    box.append(unit);
-    try { window.adsbygoogle = window.adsbygoogle || []; window.adsbygoogle.push({}); } catch (error) { console.warn('AdSense could not load this ad slot.', error); }
-  });
-}
-
 async function boot() {
   await loadCatalog();
   await loadTheme();
@@ -413,14 +360,11 @@ async function boot() {
   document.querySelectorAll('[data-copyright]').forEach((el) => { el.textContent = t('footer_copyright', { year: new Date().getFullYear() }); });
   document.body.classList.remove('js-pending');
   document.body.classList.add('js-ready');
-  let allowAds = true;
   switch (document.body.dataset.page) {
     case 'home': initHome(); break;
-    case 'article': allowAds = initArticle() !== false; break;
+    case 'article': initArticle(); break;
     case 'static': initStaticPage(); break;
-    default: allowAds = false;
   }
-  if (allowAds) await renderAds();
 }
 
 function showBootError(error) {
