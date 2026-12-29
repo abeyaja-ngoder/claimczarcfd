@@ -1,4 +1,4 @@
-/* InsuranceCase — shared styles for article pages (Fintech Investment light theme)
+/* ClaimCzar — shared styles for article pages (Fintech Investment light theme)
    Root copy: the miniapp validator resolves <link href="article.css"> from the
    workspace root. An identical copy lives at articles/article.css for Vercel
    deployment, where pages live at /articles/*.html and resolve the relative href
